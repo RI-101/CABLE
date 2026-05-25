@@ -6,7 +6,7 @@ import { Badge, statusTone } from "@/components/ui/badge";
 import { formatCurrency } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
-export const metadata = { title: "Special Tickets — ARKS" };
+export const metadata = { title: "All Tickets — ARKS" };
 
 export default async function PackManagerTicketsPage() {
   const user = await requireRole(["pack_manager", "boss"]);
@@ -21,9 +21,8 @@ export default async function PackManagerTicketsPage() {
        networks(name),
        raiser:raised_by(full_name)`
     )
-    .eq("ticket_type", "special")
     .order("created_at", { ascending: false })
-    .limit(200);
+    .limit(300);
 
   if (user.role === "pack_manager" && user.network_id) {
     q = q.eq("network_id", user.network_id);
@@ -38,9 +37,9 @@ export default async function PackManagerTicketsPage() {
   return (
     <div className="p-6 lg:p-8 space-y-6 max-w-6xl">
       <header>
-        <h1 className="text-3xl font-bold tracking-tight">Special Tickets</h1>
+        <h1 className="text-3xl font-bold tracking-tight">All Tickets</h1>
         <p className="text-sm text-text-muted mt-1">
-          Payment mismatches escalated from Call Centre — verify and resolve each one.
+          Every ticket in your network — all types, all employees.
         </p>
       </header>
 
@@ -57,6 +56,7 @@ export default async function PackManagerTicketsPage() {
               <tr>
                 <th className="text-left px-5 py-3 font-medium">When</th>
                 <th className="text-left px-5 py-3 font-medium">Customer</th>
+                <th className="text-left px-5 py-3 font-medium">Type</th>
                 <th className="text-left px-5 py-3 font-medium">Paid</th>
                 <th className="text-left px-5 py-3 font-medium">Expected</th>
                 <th className="text-left px-5 py-3 font-medium">Gap</th>
@@ -68,7 +68,7 @@ export default async function PackManagerTicketsPage() {
             <tbody className="divide-y divide-border">
               {rows.length === 0 ? (
                 <tr>
-                  <td colSpan={8} className="px-5 py-16 text-center text-text-muted">
+                  <td colSpan={9} className="px-5 py-16 text-center text-text-muted">
                     No special tickets — all amounts are matching.
                   </td>
                 </tr>
@@ -89,6 +89,7 @@ export default async function PackManagerTicketsPage() {
                       </Link>
                       <div className="text-xs text-text-muted font-mono">{cust?.stb_number} · {net?.name}</div>
                     </td>
+                    <td className="px-5 py-3 text-xs capitalize">{t.ticket_type?.replace("_", " ") ?? "—"}</td>
                     <td className="px-5 py-3 font-mono">{formatCurrency(t.payment_amount)}</td>
                     <td className="px-5 py-3 font-mono text-text-muted">{formatCurrency(t.expected_pack_price)}</td>
                     <td className="px-5 py-3 font-mono">

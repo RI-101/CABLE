@@ -3,7 +3,7 @@ import { createClient } from "@/lib/supabase/server";
 import { TicketsClient } from "@/app/(dashboard)/callcenter/tickets/TicketsClient";
 
 export const dynamic = "force-dynamic";
-export const metadata = { title: "My Tickets — ARKS" };
+export const metadata = { title: "All Tickets — ARKS" };
 
 export default async function OnFieldTicketsPage() {
   const user = await requireRole(["field", "boss"]);
@@ -13,8 +13,8 @@ export default async function OnFieldTicketsPage() {
     ? await supabase.from("networks").select("id, name").eq("id", user.network_id).maybeSingle()
     : { data: null };
 
-  // Fetch tickets raised by this user
-  const { data: tickets } = await supabase
+  // All tickets in this network — visibility across all employees
+  let q = supabase
     .from("tickets")
     .select(
       `id, ticket_type, status, priority, customer_id, network_id,
@@ -25,9 +25,14 @@ export default async function OnFieldTicketsPage() {
        customers(full_name, phone, stb_number),
        networks(name)`
     )
-    .eq("assigned_to", user.id)
     .order("created_at", { ascending: false })
-    .limit(200);
+    .limit(300);
+
+  if (user.role !== "boss" && user.network_id) {
+    q = q.eq("network_id", user.network_id);
+  }
+
+  const { data: tickets } = await q;
 
   // Fetch plans for activation / pack change forms
   const { data: plans } = await supabase
@@ -43,9 +48,9 @@ export default async function OnFieldTicketsPage() {
         <div className="text-xs uppercase tracking-wider text-text-muted">
           {network?.name ?? "All networks"}
         </div>
-        <h1 className="text-3xl font-bold tracking-tight mt-1">My Tickets</h1>
+        <h1 className="text-3xl font-bold tracking-tight mt-1">All Tickets</h1>
         <p className="text-sm text-text-muted mt-1">
-          All tickets assigned to you — complaints, activations, disconnections.
+          Every ticket in your network — all types, all employees.
         </p>
       </header>
 

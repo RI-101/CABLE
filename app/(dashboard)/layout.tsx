@@ -19,21 +19,23 @@ const NAV: Record<string, Array<{ href: string; label: string }>> = {
     { href: "/boss/settings",      label: "Settings"      }
   ],
   callcenter: [
-    { href: "/callcenter",           label: "Home"       },
-    { href: "/callcenter/customers", label: "Customers"  },
-    { href: "/callcenter/tickets",   label: "Tickets"    },
-    { href: "/callcenter/payments",  label: "Payments"   },
-    { href: "/callcenter/complaints",label: "Complaints" }
+    { href: "/callcenter",              label: "Home"        },
+    { href: "/callcenter/customers",    label: "Customers"   },
+    { href: "/callcenter/tickets",      label: "All Tickets" },
+    { href: "/callcenter/my-tickets",   label: "My Tickets"  },
+    { href: "/callcenter/payments",     label: "Payments"    },
+    { href: "/callcenter/complaints",   label: "Complaints"  }
   ],
   pack_manager: [
-    { href: "/packmanager",         label: "Home"            },
-    { href: "/packmanager/tickets", label: "Special Tickets" }
+    { href: "/packmanager",              label: "Home"        },
+    { href: "/packmanager/tickets",      label: "All Tickets" },
+    { href: "/packmanager/my-tickets",   label: "My Tickets"  }
   ],
   field: [
-    { href: "/onfield",           label: "Home"       },
-    { href: "/onfield/tasks",     label: "All Tasks"  },
-    { href: "/onfield/customers", label: "Customers"  },
-    { href: "/onfield/tickets",   label: "My Tickets" }
+    { href: "/onfield",              label: "Home"        },
+    { href: "/onfield/tickets",      label: "All Tickets" },
+    { href: "/onfield/my-tickets",   label: "My Tickets"  },
+    { href: "/onfield/customers",    label: "Customers"   }
   ]
 };
 
