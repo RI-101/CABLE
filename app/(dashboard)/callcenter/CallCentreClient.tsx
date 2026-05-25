@@ -162,9 +162,11 @@ export function CallCentreClient({
       if (!res.ok) throw new Error(data.error || "Failed");
       setMsg({
         kind: "ok",
-        text: data.escalated
-          ? "Amount mismatch detected → escalated to Pack Manager"
-          : "Activation queued — automation will run shortly"
+        text: data.escalation_reason === "automation_disabled"
+          ? "Automation is OFF — ticket sent to Pack Manager for manual activation"
+          : data.escalated
+            ? "Amount mismatch detected → escalated to Pack Manager"
+            : "Activation queued — automation will run shortly"
       });
       setMode(null);
       setSelected(null);

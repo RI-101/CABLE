@@ -4,6 +4,7 @@ import { isEncrypted } from "@/lib/encryption";
 import { Card, CardBody, CardHeader } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { CredsForm } from "./CredsForm";
+import { AutomationToggle } from "./AutomationToggle";
 
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Settings — ARKS" };
@@ -15,7 +16,7 @@ export default async function BossSettingsPage() {
   const { data: networks } = await supabase
     .from("networks")
     .select(
-      "id, name, hathway_account_id, hathway_username_encrypted, hathway_password_encrypted, is_active"
+      "id, name, hathway_account_id, hathway_username_encrypted, hathway_password_encrypted, is_active, automation_enabled"
     )
     .order("name");
 
@@ -24,8 +25,8 @@ export default async function BossSettingsPage() {
       <header>
         <h1 className="text-3xl font-bold tracking-tight">Settings</h1>
         <p className="text-sm text-text-muted mt-1">
-          Hathway portal credentials per network. Passwords are encrypted before storage
-          (AES-256-GCM); only the Python automation worker decrypts them at job time.
+          Per-network credentials and automation controls.
+          Passwords are AES-256-GCM encrypted — only the Python worker decrypts them at job time.
         </p>
       </header>
 
@@ -34,6 +35,8 @@ export default async function BossSettingsPage() {
           const hasCreds =
             isEncrypted(n.hathway_username_encrypted) &&
             isEncrypted(n.hathway_password_encrypted);
+          const automationOn = n.automation_enabled !== false; // default true if null
+
           return (
             <Card key={n.id}>
               <CardHeader>
@@ -44,13 +47,34 @@ export default async function BossSettingsPage() {
                       Account · {n.hathway_account_id}
                     </div>
                   </div>
-                  <Badge tone={hasCreds ? "success" : "warning"}>
-                    {hasCreds ? "credentials set" : "needs credentials"}
-                  </Badge>
+                  <div className="flex items-center gap-2">
+                    <Badge tone={automationOn ? "success" : "warning"}>
+                      {automationOn ? "agent on" : "agent off"}
+                    </Badge>
+                    <Badge tone={hasCreds ? "success" : "warning"}>
+                      {hasCreds ? "credentials set" : "needs credentials"}
+                    </Badge>
+                  </div>
                 </div>
               </CardHeader>
-              <CardBody>
-                <CredsForm networkId={n.id} hasCreds={hasCreds} />
+              <CardBody className="space-y-4">
+                {/* Automation toggle */}
+                <div className="border border-border rounded-md px-4 py-1">
+                  <AutomationToggle networkId={n.id} enabled={automationOn} />
+                </div>
+
+                {!automationOn && (
+                  <div className="text-xs text-warning bg-warning/10 border border-warning/30 rounded-md px-3 py-2">
+                    Agent is OFF for this network. Activation tickets will be routed to the Pack Manager
+                    for manual processing instead of the automation queue.
+                  </div>
+                )}
+
+                {/* Hathway credentials */}
+                <div>
+                  <div className="text-xs text-text-muted mb-2">Hathway portal credentials</div>
+                  <CredsForm networkId={n.id} hasCreds={hasCreds} />
+                </div>
               </CardBody>
             </Card>
           );

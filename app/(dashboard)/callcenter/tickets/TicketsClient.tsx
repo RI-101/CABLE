@@ -116,9 +116,11 @@ export function TicketsClient({
       if (!res.ok) throw new Error(data.error || "Failed");
       setMsg({ kind: "ok", text: ticketType === "complaint"
         ? "✓ Complaint raised — auto-assigned to field team"
-        : data.escalated
-          ? "⚠ Amount mismatch → escalated to Pack Manager for review"
-          : "✓ Activation queued — automation will process shortly"
+        : data.escalation_reason === "automation_disabled"
+          ? "⚠ Automation is OFF — sent to Pack Manager for manual activation"
+          : data.escalated
+            ? "⚠ Amount mismatch → escalated to Pack Manager for review"
+            : "✓ Activation queued — automation will process shortly"
       });
       setSelected(null); setQ("");
       router.refresh();

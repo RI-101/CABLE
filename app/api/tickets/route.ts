@@ -33,6 +33,14 @@ export const POST = withApi(async (req: NextRequest) => {
     throw new ApiError(403, "Customer in another network");
   }
 
+  // Check if automation is enabled for this network
+  const { data: network } = await supabase
+    .from("networks")
+    .select("automation_enabled")
+    .eq("id", customer.network_id)
+    .maybeSingle();
+  const automationEnabled = network?.automation_enabled !== false;
+
   let expectedPrice: number | null = null;
   let mismatchDiff: number | null = null;
   let willEscalateToPackManager = false;
@@ -140,7 +148,8 @@ export const POST = withApi(async (req: NextRequest) => {
       await service.from("customers").update({ outstanding_balance: newBalance }).eq("id", customer.id);
     }
 
-    if (willEscalateToPackManager) {
+    if (!automationEnabled || willEscalateToPackManager) {
+      // Route to pack manager when: automation is OFF, OR amount mismatch
       // Create a special ticket linked to this activation
       const { data: special } = await service
         .from("tickets")
@@ -158,7 +167,9 @@ export const POST = withApi(async (req: NextRequest) => {
           pack_id: body.pack_id ?? null,
           expected_pack_price: expectedPrice,
           amount_mismatch_diff: mismatchDiff,
-          description: `Amount mismatch: paid ₹${body.payment_amount} vs expected ₹${expectedPrice} (diff ₹${mismatchDiff})`,
+          description: !automationEnabled
+            ? `Automation OFF — manual activation needed. Paid ₹${body.payment_amount}${expectedPrice ? ` (expected ₹${expectedPrice})` : ""}.`
+            : `Amount mismatch: paid ₹${body.payment_amount} vs expected ₹${expectedPrice} (diff ₹${mismatchDiff})`,
           timeline: [
             {
               at: new Date().toISOString(),
@@ -178,7 +189,11 @@ export const POST = withApi(async (req: NextRequest) => {
         actor_id: user.id,
         actor_role: user.role,
         action: "escalated_to_pack_manager",
-        details: { special_ticket_id: special?.id, mismatch_diff: mismatchDiff }
+        details: {
+          special_ticket_id: special?.id,
+          mismatch_diff: mismatchDiff,
+          reason: !automationEnabled ? "automation_disabled" : "amount_mismatch"
+        }
       });
 
       // Notify pack managers
@@ -187,8 +202,12 @@ export const POST = withApi(async (req: NextRequest) => {
         await notify({
           user_ids: pms,
           type: "special_ticket_raised",
-          title: "Amount mismatch — needs review",
-          body: `${customer.full_name}: paid ₹${body.payment_amount} vs expected ₹${expectedPrice}`,
+          title: !automationEnabled
+            ? "Manual activation needed — agent is OFF"
+            : "Amount mismatch — needs review",
+          body: !automationEnabled
+            ? `${customer.full_name}: paid ₹${body.payment_amount} — activate manually on Hathway`
+            : `${customer.full_name}: paid ₹${body.payment_amount} vs expected ₹${expectedPrice}`,
           href: `/packmanager/tickets/${special.id}`,
           ticket_id: special.id
         });
@@ -283,7 +302,12 @@ export const POST = withApi(async (req: NextRequest) => {
     user_agent: info.user_agent
   });
 
-  return ok({ ticket_id: ticket.id, escalated: willEscalateToPackManager }, 201);
+  const escalated = willEscalateToPackManager || !automationEnabled;
+  return ok({
+    ticket_id: ticket.id,
+    escalated,
+    escalation_reason: !automationEnabled ? "automation_disabled" : willEscalateToPackManager ? "amount_mismatch" : null
+  }, 201);
 });
 
 /**
