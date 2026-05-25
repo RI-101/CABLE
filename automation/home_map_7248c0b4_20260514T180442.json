@@ -1,0 +1,1487 @@
+{
+  "url": "https://hathway-connect.com/hathway5/Transaction/Home.aspx",
+  "title": "HATHWAY",
+  "links": [
+    {
+      "text": "Change Image",
+      "href": "javascript:void(0);",
+      "id": "changeimg",
+      "onclick": "uploadimg();"
+    },
+    {
+      "text": "",
+      "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkimgupload\", \"\", true, \"\", \"\", false, true))",
+      "id": "lnkimgupload",
+      "onclick": null
+    },
+    {
+      "text": "Change Password",
+      "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lbChangePass\", \"\", true, \"\", \"\", false, true))",
+      "id": "lbChangePass",
+      "onclick": null
+    },
+    {
+      "text": "Signout",
+      "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkLogOut\", \"\", true, \"\", \"\", false, true))",
+      "id": "lnkLogOut",
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Transaction/Home.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Reports/rptSelfHelpTool.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Master/frmDashboard_hwc.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Transaction/frmAssignPlan.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Transaction/TransBalanceManagementPages.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Transaction/TransBulkPages.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Master/mstHelpDeskPages.aspx",
+      "id": "Helpdesk",
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "#",
+      "id": null,
+      "onclick": "return notificationOpen1();"
+    },
+    {
+      "text": "",
+      "href": "../Master/mstTicketMenu.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Reports/rptnoncasreport.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Transaction/frmInventoryManu.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Transaction/TransNotificationPages.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Master/mstLCOAdminPages.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "frmSelfcare.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Master/frmgstn.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "../Reports/rptHwaylcolegelDet.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "Legal",
+      "href": "../Reports/rptHwaylcolegelDet.aspx",
+      "id": null,
+      "onclick": null
+    },
+    {
+      "text": "Resend OTP",
+      "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkResendOtp\", \"\", true, \"\", \"\", false, true))",
+      "id": "lnkResendOtp",
+      "onclick": null
+    },
+    {
+      "text": "Resend OTP",
+      "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkResendOtpNew\", \"\", true, \"\", \"\", false, true))",
+      "id": "lnkResendOtpNew",
+      "onclick": null
+    },
+    {
+      "text": "",
+      "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkFake\", \"\", true, \"\", \"\", false, true))",
+      "id": "lnkFake",
+      "onclick": null
+    }
+  ],
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "file",
+      "id": "flpimg",
+      "name": "ctl00$flpimg",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "imgbtnediticon",
+      "name": "ctl00$imgbtnediticon",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "imgbtncancelicon",
+      "name": "ctl00$imgbtncancelicon",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "ImgNotification",
+      "name": "ctl00$ImgNotification",
+      "placeholder": null,
+      "visible": true
+    },
+    {
+      "tag": "select",
+      "type": null,
+      "id": "ddlLang",
+      "name": "ctl00$ddlLang",
+      "placeholder": null,
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "MasterBody_imgAndroid",
+      "name": "ctl00$MasterBody$imgAndroid",
+      "placeholder": null,
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnlco",
+      "name": "ctl00$MasterBody$hdnlco",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "MasterBody_imgPortper",
+      "name": "ctl00$MasterBody$imgPortper",
+      "placeholder": null,
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "MasterBody_imgGlobalAutoRenewal",
+      "name": "ctl00$MasterBody$imgGlobalAutoRenewal",
+      "placeholder": null,
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "MasterBody_hdnMsgBox",
+      "name": "ctl00$MasterBody$hdnMsgBox",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rboption_0",
+      "name": "ctl00$MasterBody$rboption",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_ckOld",
+      "name": "ctl00$MasterBody$ckOld",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "MasterBody_txtLCOExist",
+      "name": "ctl00$MasterBody$txtLCOExist",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_ckNew",
+      "name": "ctl00$MasterBody$ckNew",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "MasterBody_txtNewContactNo",
+      "name": "ctl00$MasterBody$txtNewContactNo",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btncnfmBlck",
+      "name": "ctl00$MasterBody$btncnfmBlck",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": "MasterBody_Button3",
+      "name": "ctl00$MasterBody$Button3",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "MasterBody_hdnglobal",
+      "name": "ctl00$MasterBody$hdnglobal",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnconfirm",
+      "name": "ctl00$MasterBody$btnconfirm",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnsubmit",
+      "name": "ctl00$MasterBody$btnsubmit",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": "MasterBody_btncancel",
+      "name": "ctl00$MasterBody$btncancel",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": "MasterBody_btnclose",
+      "name": "ctl00$MasterBody$btnclose",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "MasterBody_hdnBankDetails",
+      "name": "ctl00$MasterBody$hdnBankDetails",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdbtnAcctype_0",
+      "name": "ctl00$MasterBody$rdbtnAcctype",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdbtnAcctype_1",
+      "name": "ctl00$MasterBody$rdbtnAcctype",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "MasterBody_txtBankAccNo",
+      "name": "ctl00$MasterBody$txtBankAccNo",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "MasterBody_txtAccName",
+      "name": "ctl00$MasterBody$txtAccName",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "MasterBody_txtIFCICode",
+      "name": "ctl00$MasterBody$txtIFCICode",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "MasterBody_txtBankName",
+      "name": "ctl00$MasterBody$txtBankName",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "MasterBody_txtBankBranch",
+      "name": "ctl00$MasterBody$txtBankBranch",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "MasterBody_txtPANCard",
+      "name": "ctl00$MasterBody$txtPANCard",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "file",
+      "id": "MasterBody_fupCancelCheque",
+      "name": "ctl00$MasterBody$fupCancelCheque",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnBankDetSubmit",
+      "name": "ctl00$MasterBody$btnBankDetSubmit",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnBankDetSkip",
+      "name": "ctl00$MasterBody$btnBankDetSkip",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "MasterBody_hdnglobalMSG1",
+      "name": "ctl00$MasterBody$hdnglobalMSG1",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": "MasterBody_Button1",
+      "name": "ctl00$MasterBody$Button1",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "MasterBody_hdnInv",
+      "name": "ctl00$MasterBody$hdnInv",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnAcceptAll",
+      "name": "ctl00$MasterBody$btnAcceptAll",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "MasterBody_hdnPODArchive",
+      "name": "ctl00$MasterBody$hdnPODArchive",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnGenerateExcel",
+      "name": "ctl00$MasterBody$btnGenerateExcel",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "MasterBody_hdnDTH",
+      "name": "ctl00$MasterBody$hdnDTH",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnDTHAccept",
+      "name": "ctl00$MasterBody$btnDTHAccept",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnDTHSkip",
+      "name": "ctl00$MasterBody$btnDTHSkip",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "MasterBody_hdnportper",
+      "name": "ctl00$MasterBody$hdnportper",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnGenPop2",
+      "name": "ctl00$hdnGenPop2",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "password",
+      "id": "txtGenCurPass",
+      "name": "ctl00$txtGenCurPass",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "password",
+      "id": "txtGenNewPass",
+      "name": "ctl00$txtGenNewPass",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "password",
+      "id": "txtGenConPass",
+      "name": "ctl00$txtGenConPass",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnGenChangePass",
+      "name": "ctl00$btnGenChangePass",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": "btnOKGenPass",
+      "name": "ctl00$btnOKGenPass",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnhomeimage",
+      "name": "ctl00$hdnhomeimage",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "dummy",
+      "name": "ctl00$dummy",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "chkterm",
+      "name": "ctl00$chkterm",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "BtnAcceptMiaterms",
+      "name": "ctl00$BtnAcceptMiaterms",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnaccetLater",
+      "name": "ctl00$btnaccetLater",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "BtnRejectMiaterms",
+      "name": "ctl00$BtnRejectMiaterms",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "dummymia",
+      "name": "ctl00$dummymia",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "chktermWB",
+      "name": "ctl00$chktermWB",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "BtnAcceptMiatermsWB",
+      "name": "ctl00$BtnAcceptMiatermsWB",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "BtnRejectMiatermsWB",
+      "name": "ctl00$BtnRejectMiatermsWB",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btndummyreviewconfirm",
+      "name": "ctl00$btndummyreviewconfirm",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": "Button4",
+      "name": "ctl00$Button4",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnEditLCODetail1",
+      "name": "ctl00$hdnEditLCODetail1",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtcontactperson",
+      "name": "ctl00$txtcontactperson",
+      "placeholder": "Enter Contact Person",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtcontactnum",
+      "name": "ctl00$txtcontactnum",
+      "placeholder": "Enter Contact Number",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtemailid",
+      "name": "ctl00$txtemailid",
+      "placeholder": "Enter Email ID",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtpostalnum",
+      "name": "ctl00$txtpostalnum",
+      "placeholder": "Enter Postal Licence Number",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtpostalexpiry",
+      "name": "ctl00$txtpostalexpiry",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOk",
+      "name": "ctl00$btnOk",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnSkip",
+      "name": "ctl00$btnSkip",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnEditLCODetail1New",
+      "name": "ctl00$hdnEditLCODetail1New",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtcontactpersonNew",
+      "name": "ctl00$txtcontactpersonNew",
+      "placeholder": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtcontactnumNew",
+      "name": "ctl00$txtcontactnumNew",
+      "placeholder": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtPinCode",
+      "name": "ctl00$txtPinCode",
+      "placeholder": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtCity",
+      "name": "ctl00$txtCity",
+      "placeholder": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtTaluka",
+      "name": "ctl00$txtTaluka",
+      "placeholder": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtVillage",
+      "name": "ctl00$txtVillage",
+      "placeholder": "",
+      "visible": false
+    },
+    {
+      "tag": "textarea",
+      "type": null,
+      "id": "txtCaddress",
+      "name": "ctl00$txtCaddress",
+      "placeholder": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtHouseNo",
+      "name": "ctl00$txtHouseNo",
+      "placeholder": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOkNew",
+      "name": "ctl00$btnOkNew",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnDataPrevAct",
+      "name": "ctl00$hdnDataPrevAct",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnDPAOk",
+      "name": "ctl00$btnDPAOk",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnDPASkip",
+      "name": "ctl00$btnDPASkip",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdVerify",
+      "name": "ctl00$hdVerify",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnVerifyOk",
+      "name": "ctl00$btnVerifyOk",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnVerifyCancel",
+      "name": "ctl00$btnVerifyCancel",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnMsg",
+      "name": "ctl00$hdnMsg",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOkMsg",
+      "name": "ctl00$btnOkMsg",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnOtp",
+      "name": "ctl00$hdnOtp",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtOTP",
+      "name": "ctl00$txtOTP",
+      "placeholder": "Enter OTP",
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOtpOk",
+      "name": "ctl00$btnOtpOk",
+      "placeholder": null,
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOtpCancel",
+      "name": "ctl00$btnOtpCancel",
+      "placeholder": null,
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnOtpNew",
+      "name": "ctl00$hdnOtpNew",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtOTPNew",
+      "name": "ctl00$txtOTPNew",
+      "placeholder": "Enter OTP",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOtpOkNew",
+      "name": "ctl00$btnOtpOkNew",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOtpCancelNew",
+      "name": "ctl00$btnOtpCancelNew",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnConfirm",
+      "name": "ctl00$hdnConfirm",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnYesConfirm",
+      "name": "ctl00$btnYesConfirm",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnNoConfirm",
+      "name": "ctl00$btnNoConfirm",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdKYC",
+      "name": "ctl00$hdKYC",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnKYCOk",
+      "name": "ctl00$btnKYCOk",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnpopMsgbalanceRef",
+      "name": "ctl00$hdnpopMsgbalanceRef",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnConfirm",
+      "name": "ctl00$btnConfirm",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "Button1",
+      "name": "ctl00$Button1",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnpopUPIPage",
+      "name": "ctl00$hdnpopUPIPage",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "ImageButton1",
+      "name": "ctl00$ImageButton1",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "txtVPA",
+      "name": "ctl00$txtVPA",
+      "placeholder": "ashXXXXrd@okhdfcbank",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnVPA",
+      "name": "ctl00$btnVPA",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "hdnSession",
+      "name": "ctl00$hdnSession",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnSession",
+      "name": "ctl00$btnSession",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnYes",
+      "name": "ctl00$btnYes",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnNo",
+      "name": "ctl00$btnNo",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "__EVENTTARGET",
+      "name": "__EVENTTARGET",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "__EVENTARGUMENT",
+      "name": "__EVENTARGUMENT",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "__LASTFOCUS",
+      "name": "__LASTFOCUS",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "__VIEWSTATE",
+      "name": "__VIEWSTATE",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "__VIEWSTATEGENERATOR",
+      "name": "__VIEWSTATEGENERATOR",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "__VIEWSTATEENCRYPTED",
+      "name": "__VIEWSTATEENCRYPTED",
+      "placeholder": null,
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "hidden",
+      "id": "__AjaxControlToolkitCalendarCssLoaded",
+      "name": "__AjaxControlToolkitCalendarCssLoaded",
+      "placeholder": null,
+      "visible": false
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "imgbtnediticon",
+      "text": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "imgbtncancelicon",
+      "text": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "ImgNotification",
+      "text": "",
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "MasterBody_imgAndroid",
+      "text": "",
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "MasterBody_imgPortper",
+      "text": "",
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "MasterBody_imgGlobalAutoRenewal",
+      "text": "",
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btncnfmBlck",
+      "text": "Confirm",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": "MasterBody_Button3",
+      "text": "Cancel",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnconfirm",
+      "text": "Yes",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnsubmit",
+      "text": "Confirm",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": "MasterBody_btncancel",
+      "text": "Cancel",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": "MasterBody_btnclose",
+      "text": "Close",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnBankDetSubmit",
+      "text": "SUBMIT",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnBankDetSkip",
+      "text": "SKIP",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": "MasterBody_Button1",
+      "text": "Close",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnAcceptAll",
+      "text": "Accept selected records",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnGenerateExcel",
+      "text": "Generate Excel",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnDTHAccept",
+      "text": "Accept",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnDTHSkip",
+      "text": "Skip",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnGenChangePass",
+      "text": "Change",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": "btnOKGenPass",
+      "text": "Cancel",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "dummy",
+      "text": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "BtnAcceptMiaterms",
+      "text": "Proceed",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnaccetLater",
+      "text": "Remind Later",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "BtnRejectMiaterms",
+      "text": "Cancel",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "dummymia",
+      "text": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "BtnAcceptMiatermsWB",
+      "text": "Proceed",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "BtnRejectMiatermsWB",
+      "text": "Cancel",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btndummyreviewconfirm",
+      "text": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": "Button4",
+      "text": "Close",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOk",
+      "text": "Ok",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnSkip",
+      "text": "Skip",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOkNew",
+      "text": "Ok",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnDPAOk",
+      "text": "I Accept",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnDPASkip",
+      "text": "Skip",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnVerifyOk",
+      "text": "OK",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnVerifyCancel",
+      "text": "Cancel",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOkMsg",
+      "text": "OK",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOtpOk",
+      "text": "Ok",
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOtpCancel",
+      "text": "Cancel",
+      "visible": true
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOtpOkNew",
+      "text": "Ok",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnOtpCancelNew",
+      "text": "Cancel",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnYesConfirm",
+      "text": "Yes",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnNoConfirm",
+      "text": "No",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnKYCOk",
+      "text": "OK",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnConfirm",
+      "text": "Confirm",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "Button1",
+      "text": "Cancel",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "ImageButton1",
+      "text": "",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnVPA",
+      "text": "Submit",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnSession",
+      "text": "Ok",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnYes",
+      "text": "Yes",
+      "visible": false
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "btnNo",
+      "text": "No",
+      "visible": false
+    }
+  ],
+  "menu_items": [
+    {
+      "tag": "ul",
+      "id": null,
+      "class": "ca-menu",
+      "text": "Change Image"
+    },
+    {
+      "tag": "li",
+      "id": null,
+      "class": null,
+      "text": "Change Image"
+    }
+  ],
+  "network_name": "Sri Mahalakshmi Cable Network",
+  "network_id": "7248c0b4-be6d-4222-83c4-e715282cb738",
+  "timestamp": "2026-05-14T18:04:42.658292"
+}

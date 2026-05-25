@@ -1,0 +1,4416 @@
+{
+  "state_a_after_search": {
+    "url": "https://hathway-connect.com/hathway6/Transaction/frmAssignPlan.aspx",
+    "scrollHeight": 900,
+    "scrollY": 0,
+    "viewportH": 900,
+    "buttons": [
+      {
+        "tag": "input",
+        "id": "imgbtnediticon",
+        "type": "image",
+        "name": "ctl00$imgbtnediticon",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "imgbtncancelicon",
+        "type": "image",
+        "name": "ctl00$imgbtncancelicon",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "ImgNotification",
+        "type": "image",
+        "name": "ctl00$ImgNotification",
+        "text": "",
+        "href": null,
+        "visible": true,
+        "bounds": {
+          "top": 149,
+          "height": 31
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnSearch",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnSearch",
+        "text": "Search",
+        "href": null,
+        "visible": true,
+        "bounds": {
+          "top": 351,
+          "height": 20
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_GridVC_btnServiceDt_0",
+        "type": "submit",
+        "name": "ctl00$MasterBody$GridVC$ctl02$btnServiceDt",
+        "text": "View",
+        "href": null,
+        "visible": true,
+        "bounds": {
+          "top": 632,
+          "height": 19
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnModifyCust",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnModifyCust",
+        "text": "Modify Customer Detail",
+        "href": null,
+        "visible": true,
+        "bounds": {
+          "top": 678,
+          "height": 24
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnConfirm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Btnautorenewsubmit",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Btnautorenewsubmit",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnautorenewcancel",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnautorenewcancel",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btndummy",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btndummy",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnsearchplan",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnsearchplan",
+        "text": "Search",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnsearchfilter2",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnsearchfilter2",
+        "text": "Search",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnAddPlan",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnAddPlan",
+        "text": "Add",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnaddplanConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnaddplanConfirm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_BtnAutoRenewAll",
+        "type": "submit",
+        "name": "ctl00$MasterBody$BtnAutoRenewAll",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button16",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button16",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button17",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button17",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnRenewNowConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnRenewNowConfirm",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button4",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button4",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button20",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button20",
+        "text": "ADD",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnalacartechangeconfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnalacartechangeconfirm",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button8",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button8",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnChangePlan",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnChangePlan",
+        "text": "Change",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnChangePlanConfirmation",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnChangePlanConfirmation",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnChangePlanContinue",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnChangePlanContinue",
+        "text": "Continue",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnClodeMsg",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnClodeMsg",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnFOCMsgClose",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnFOCMsgClose",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnPopupServiceConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnPopupServiceConfirm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnYES",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnYES",
+        "text": "YES",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnNO",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnNO",
+        "text": "NO",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnServiceInfoSubmit",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnServiceInfoSubmit",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnPopupFinalConfYes",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnPopupFinalConfYes",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button1",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button1",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnpopretracservice",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnpopretracservice",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button7",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button7",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnModify",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnModify",
+        "text": "Modify",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnModifycustCan",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnModifycustCan",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button3",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button3",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button5",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button5",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnModifyConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnModifyConfirm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button6",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button6",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnAutoRenew",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnAutoRenew",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnAutopopClose",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnAutopopClose",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button2",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button2",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnSubmit",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnSubmit",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnswapConf",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnswapConf",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnSawpConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnSawpConfirm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnSwapClose",
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnSWAPConfirmation1",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnSWAPConfirmation1",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnSWAPConfirmationClose",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnSWAPConfirmationClose",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button12",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button12",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button9",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button9",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button21",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button21",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button22",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button22",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button10",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button10",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnFaultyclose",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnFaultyclose",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button14",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button14",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button15",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button15",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button11",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button11",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button13",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button13",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnTerminatClose",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnTerminatClose",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button18",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button18",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button19",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button19",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button23",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button23",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button28",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button28",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button25",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button25",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button24",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button24",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button27",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button27",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnBouquetChannelsBack",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnBouquetChannelsBack",
+        "text": "Back",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_hdnOtpPoupup",
+        "type": "submit",
+        "name": "ctl00$MasterBody$hdnOtpPoupup",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_BtnOtpPoupup",
+        "type": "submit",
+        "name": "ctl00$MasterBody$BtnOtpPoupup",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_BtnCloseOrderStatus",
+        "type": "button",
+        "name": "ctl00$MasterBody$BtnCloseOrderStatus",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button26",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button26",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnclose",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnclose",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button32",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button32",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnDuplicatePlans",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnDuplicatePlans",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnOkMsg",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnOkMsg",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnOtpOk",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnOtpOk",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnOtpCancel",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnOtpCancel",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnPopCnfm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnPopCnfm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnCancleCnf",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnCancleCnf",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnServicedt",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnServicedt",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnOTTclose",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnOTTclose",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_BtnOTTValid",
+        "type": "submit",
+        "name": "ctl00$MasterBody$BtnOTTValid",
+        "text": "Validate",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button34",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button34",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnOTTOtpOk",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnOTTOtpOk",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnOTTOtpCancel",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnOTTOtpCancel",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_BtnAcceptMiatermsOTT",
+        "type": "submit",
+        "name": "ctl00$MasterBody$BtnAcceptMiatermsOTT",
+        "text": "Proceed",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_BtnRejectMiatermsOTT",
+        "type": "submit",
+        "name": "ctl00$MasterBody$BtnRejectMiatermsOTT",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnFreeDishCNFyes",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnFreeDishCNFyes",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnFreeDishCNFno",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnFreeDishCNFno",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnFreeDishCNFCnfm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnFreeDishCNFCnfm",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnFreeDishCNFCnfmCancel",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnFreeDishCNFCnfmCancel",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button30",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button30",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnfocaddplan",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnfocaddplan",
+        "text": "Add",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button29",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button29",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnQrcodeConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnQrcodeConfirm",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button39",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button39",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnAutoRenewVC",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnAutoRenewVC",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnAutoRenewVCClose",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnAutoRenewVCClose",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnGenChangePass",
+        "type": "submit",
+        "name": "ctl00$btnGenChangePass",
+        "text": "Change",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOKGenPass",
+        "type": "button",
+        "name": "ctl00$btnOKGenPass",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "dummy",
+        "type": "submit",
+        "name": "ctl00$dummy",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "BtnAcceptMiaterms",
+        "type": "submit",
+        "name": "ctl00$BtnAcceptMiaterms",
+        "text": "Proceed",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnaccetLater",
+        "type": "submit",
+        "name": "ctl00$btnaccetLater",
+        "text": "Remind Later",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "BtnRejectMiaterms",
+        "type": "submit",
+        "name": "ctl00$BtnRejectMiaterms",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "dummymia",
+        "type": "submit",
+        "name": "ctl00$dummymia",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "BtnAcceptMiatermsWB",
+        "type": "submit",
+        "name": "ctl00$BtnAcceptMiatermsWB",
+        "text": "Proceed",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "BtnRejectMiatermsWB",
+        "type": "submit",
+        "name": "ctl00$BtnRejectMiatermsWB",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btndummyreviewconfirm",
+        "type": "submit",
+        "name": "ctl00$btndummyreviewconfirm",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "Button4",
+        "type": "button",
+        "name": "ctl00$Button4",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOk",
+        "type": "submit",
+        "name": "ctl00$btnOk",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnSkip",
+        "type": "submit",
+        "name": "ctl00$btnSkip",
+        "text": "Skip",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOkNew",
+        "type": "submit",
+        "name": "ctl00$btnOkNew",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnDPAOk",
+        "type": "submit",
+        "name": "ctl00$btnDPAOk",
+        "text": "I Accept",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnDPASkip",
+        "type": "submit",
+        "name": "ctl00$btnDPASkip",
+        "text": "Skip",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnVerifyOk",
+        "type": "submit",
+        "name": "ctl00$btnVerifyOk",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnVerifyCancel",
+        "type": "submit",
+        "name": "ctl00$btnVerifyCancel",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOkMsg",
+        "type": "submit",
+        "name": "ctl00$btnOkMsg",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOtpOk",
+        "type": "submit",
+        "name": "ctl00$btnOtpOk",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOtpCancel",
+        "type": "submit",
+        "name": "ctl00$btnOtpCancel",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOtpOkNew",
+        "type": "submit",
+        "name": "ctl00$btnOtpOkNew",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOtpCancelNew",
+        "type": "submit",
+        "name": "ctl00$btnOtpCancelNew",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnYesConfirm",
+        "type": "submit",
+        "name": "ctl00$btnYesConfirm",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnNoConfirm",
+        "type": "submit",
+        "name": "ctl00$btnNoConfirm",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnKYCOk",
+        "type": "submit",
+        "name": "ctl00$btnKYCOk",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnConfirm",
+        "type": "submit",
+        "name": "ctl00$btnConfirm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "Button1",
+        "type": "submit",
+        "name": "ctl00$Button1",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "ImageButton1",
+        "type": "image",
+        "name": "ctl00$ImageButton1",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnVPA",
+        "type": "submit",
+        "name": "ctl00$btnVPA",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnSession",
+        "type": "submit",
+        "name": "ctl00$btnSession",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnYes",
+        "type": "submit",
+        "name": "ctl00$btnYes",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnNo",
+        "type": "submit",
+        "name": "ctl00$btnNo",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      }
+    ],
+    "links": [
+      {
+        "tag": "a",
+        "id": "changeimg",
+        "type": null,
+        "name": null,
+        "text": "Change Image",
+        "href": "javascript:void(0);",
+        "visible": true,
+        "bounds": {
+          "top": 132,
+          "height": 12
+        }
+      },
+      {
+        "tag": "a",
+        "id": "lnkimgupload",
+        "type": null,
+        "name": null,
+        "text": "",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkimgupload\", \"\", true, \"\", \"\", false, true))",
+        "visible": false,
+        "bounds": {
+          "top": 97,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": "lbChangePass",
+        "type": null,
+        "name": null,
+        "text": "Change Password",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lbChangePass\", \"\", true, \"\", \"\", false, true))",
+        "visible": true,
+        "bounds": {
+          "top": 187,
+          "height": 16
+        }
+      },
+      {
+        "tag": "a",
+        "id": "lnkLogOut",
+        "type": null,
+        "name": null,
+        "text": "Signout",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkLogOut\", \"\", true, \"\", \"\", false, true))",
+        "visible": true,
+        "bounds": {
+          "top": 187,
+          "height": 16
+        }
+      },
+      {
+        "tag": "a",
+        "id": null,
+        "type": null,
+        "name": null,
+        "text": "Home",
+        "href": "../Transaction/Home.aspx",
+        "visible": true,
+        "bounds": {
+          "top": 196,
+          "height": 21
+        }
+      },
+      {
+        "tag": "a",
+        "id": "MasterBody_Details",
+        "type": null,
+        "name": null,
+        "text": "Detail",
+        "href": "#Detailss",
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": "MasterBody_lnkDetail",
+        "type": null,
+        "name": null,
+        "text": "Customer Details",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$MasterBody$lnkDetail\", \"\", true, \"\", \"\", false, true))",
+        "visible": true,
+        "bounds": {
+          "top": 396,
+          "height": 28
+        }
+      },
+      {
+        "tag": "a",
+        "id": "MasterBody_lnkAddon1",
+        "type": null,
+        "name": null,
+        "text": "Main TV",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$MasterBody$lnkAddon1\", \"\", true, \"\", \"\", false, true))",
+        "visible": true,
+        "bounds": {
+          "top": 396,
+          "height": 28
+        }
+      },
+      {
+        "tag": "a",
+        "id": "MasterBody_lnkatag1",
+        "type": null,
+        "name": null,
+        "text": "",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$MasterBody$lnkatag1\", \"\", true, \"\", \"\", false, true))",
+        "visible": false,
+        "bounds": {
+          "top": 425,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": "MasterBody_HyperLink1",
+        "type": null,
+        "name": null,
+        "text": "E-Caf Report",
+        "href": "../Reports/rptEcafCustDetails.aspx?vc=N70195466134",
+        "visible": true,
+        "bounds": {
+          "top": 679,
+          "height": 21
+        }
+      },
+      {
+        "tag": "a",
+        "id": "MasterBody_lnkResendOtp",
+        "type": null,
+        "name": null,
+        "text": "Resend OTP",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$MasterBody$lnkResendOtp\", \"\", true, \"\", \"\", false, true))",
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": null,
+        "type": null,
+        "name": null,
+        "text": "Legal",
+        "href": "../Reports/rptHwaylcolegelDet.aspx",
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": "lnkResendOtp",
+        "type": null,
+        "name": null,
+        "text": "Resend OTP",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkResendOtp\", \"\", true, \"\", \"\", false, true))",
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": "lnkResendOtpNew",
+        "type": null,
+        "name": null,
+        "text": "Resend OTP",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkResendOtpNew\", \"\", true, \"\", \"\", false, true))",
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": "lnkFake",
+        "type": null,
+        "name": null,
+        "text": "",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkFake\", \"\", true, \"\", \"\", false, true))",
+        "visible": false,
+        "bounds": {
+          "top": 702,
+          "height": 0
+        }
+      }
+    ],
+    "sections": [
+      {
+        "tag": "div",
+        "id": "MasterBody_UpdatePanel1",
+        "class": "",
+        "top": 254,
+        "height": 440,
+        "child_buttons": [
+          {
+            "id": "MasterBody_btnSearch",
+            "text": "Search"
+          },
+          {
+            "id": "MasterBody_GridVC_btnServiceDt_0",
+            "text": "View"
+          },
+          {
+            "id": "MasterBody_btnModifyCust",
+            "text": "Modify Customer Detail"
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "id": "MasterBody_dynamiclink",
+        "class": "",
+        "top": 391,
+        "height": 325,
+        "child_buttons": [
+          {
+            "id": "MasterBody_GridVC_btnServiceDt_0",
+            "text": "View"
+          },
+          {
+            "id": "MasterBody_btnModifyCust",
+            "text": "Modify Customer Detail"
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "id": "tabs-1",
+        "class": "ui-tabs ui-widget ui-widget-content ui-corner-all",
+        "top": 391,
+        "height": 325,
+        "child_buttons": [
+          {
+            "id": "MasterBody_GridVC_btnServiceDt_0",
+            "text": "View"
+          },
+          {
+            "id": "MasterBody_btnModifyCust",
+            "text": "Modify Customer Detail"
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "id": "MasterBody_Detailss",
+        "class": "",
+        "top": 436,
+        "height": 269,
+        "child_buttons": [
+          {
+            "id": "MasterBody_GridVC_btnServiceDt_0",
+            "text": "View"
+          },
+          {
+            "id": "MasterBody_btnModifyCust",
+            "text": "Modify Customer Detail"
+          }
+        ]
+      },
+      {
+        "tag": "table",
+        "id": "MasterBody_tbl",
+        "class": "",
+        "top": 436,
+        "height": 269,
+        "child_buttons": [
+          {
+            "id": "MasterBody_GridVC_btnServiceDt_0",
+            "text": "View"
+          },
+          {
+            "id": "MasterBody_btnModifyCust",
+            "text": "Modify Customer Detail"
+          }
+        ]
+      }
+    ]
+  },
+  "state_f_after_view_ok": {
+    "url": "https://hathway-connect.com/hathway6/Transaction/frmAssignPlan.aspx",
+    "scrollHeight": 900,
+    "scrollY": 0,
+    "viewportH": 900,
+    "buttons": [
+      {
+        "tag": "input",
+        "id": "imgbtnediticon",
+        "type": "image",
+        "name": "ctl00$imgbtnediticon",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "imgbtncancelicon",
+        "type": "image",
+        "name": "ctl00$imgbtncancelicon",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "ImgNotification",
+        "type": "image",
+        "name": "ctl00$ImgNotification",
+        "text": "",
+        "href": null,
+        "visible": true,
+        "bounds": {
+          "top": 149,
+          "height": 31
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnSearch",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnSearch",
+        "text": "Search",
+        "href": null,
+        "visible": true,
+        "bounds": {
+          "top": 351,
+          "height": 20
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_GridVC_btnServiceDt_0",
+        "type": "submit",
+        "name": "ctl00$MasterBody$GridVC$ctl02$btnServiceDt",
+        "text": "View",
+        "href": null,
+        "visible": true,
+        "bounds": {
+          "top": 632,
+          "height": 19
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnModifyCust",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnModifyCust",
+        "text": "Modify Customer Detail",
+        "href": null,
+        "visible": true,
+        "bounds": {
+          "top": 678,
+          "height": 24
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnConfirm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Btnautorenewsubmit",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Btnautorenewsubmit",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnautorenewcancel",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnautorenewcancel",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btndummy",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btndummy",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnsearchplan",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnsearchplan",
+        "text": "Search",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnsearchfilter2",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnsearchfilter2",
+        "text": "Search",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnAddPlan",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnAddPlan",
+        "text": "Add",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnaddplanConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnaddplanConfirm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_BtnAutoRenewAll",
+        "type": "submit",
+        "name": "ctl00$MasterBody$BtnAutoRenewAll",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button16",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button16",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button17",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button17",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnRenewNowConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnRenewNowConfirm",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button4",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button4",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button20",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button20",
+        "text": "ADD",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnalacartechangeconfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnalacartechangeconfirm",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button8",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button8",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnChangePlan",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnChangePlan",
+        "text": "Change",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnChangePlanConfirmation",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnChangePlanConfirmation",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnChangePlanContinue",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnChangePlanContinue",
+        "text": "Continue",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnClodeMsg",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnClodeMsg",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnFOCMsgClose",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnFOCMsgClose",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnPopupServiceConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnPopupServiceConfirm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnYES",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnYES",
+        "text": "YES",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnNO",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnNO",
+        "text": "NO",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnServiceInfoSubmit",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnServiceInfoSubmit",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnPopupFinalConfYes",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnPopupFinalConfYes",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button1",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button1",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnpopretracservice",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnpopretracservice",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button7",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button7",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnModify",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnModify",
+        "text": "Modify",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnModifycustCan",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnModifycustCan",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button3",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button3",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button5",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button5",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnModifyConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnModifyConfirm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button6",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button6",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnAutoRenew",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnAutoRenew",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnAutopopClose",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnAutopopClose",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button2",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button2",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnSubmit",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnSubmit",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnswapConf",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnswapConf",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnSawpConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnSawpConfirm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnSwapClose",
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnSWAPConfirmation1",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnSWAPConfirmation1",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnSWAPConfirmationClose",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnSWAPConfirmationClose",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button12",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button12",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button9",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button9",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button21",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button21",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button22",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button22",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button10",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button10",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnFaultyclose",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnFaultyclose",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button14",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button14",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button15",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button15",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button11",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button11",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button13",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button13",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnTerminatClose",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnTerminatClose",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button18",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button18",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button19",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button19",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button23",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button23",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button28",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button28",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button25",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button25",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button24",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button24",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button27",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button27",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnBouquetChannelsBack",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnBouquetChannelsBack",
+        "text": "Back",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_hdnOtpPoupup",
+        "type": "submit",
+        "name": "ctl00$MasterBody$hdnOtpPoupup",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_BtnOtpPoupup",
+        "type": "submit",
+        "name": "ctl00$MasterBody$BtnOtpPoupup",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_BtnCloseOrderStatus",
+        "type": "button",
+        "name": "ctl00$MasterBody$BtnCloseOrderStatus",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button26",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button26",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnclose",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnclose",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": null,
+        "type": "button",
+        "name": null,
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button32",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button32",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnDuplicatePlans",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnDuplicatePlans",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnOkMsg",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnOkMsg",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnOtpOk",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnOtpOk",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnOtpCancel",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnOtpCancel",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnPopCnfm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnPopCnfm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnCancleCnf",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnCancleCnf",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnServicedt",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnServicedt",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnOTTclose",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnOTTclose",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_BtnOTTValid",
+        "type": "submit",
+        "name": "ctl00$MasterBody$BtnOTTValid",
+        "text": "Validate",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button34",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button34",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnOTTOtpOk",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnOTTOtpOk",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnOTTOtpCancel",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnOTTOtpCancel",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_BtnAcceptMiatermsOTT",
+        "type": "submit",
+        "name": "ctl00$MasterBody$BtnAcceptMiatermsOTT",
+        "text": "Proceed",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_BtnRejectMiatermsOTT",
+        "type": "submit",
+        "name": "ctl00$MasterBody$BtnRejectMiatermsOTT",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnFreeDishCNFyes",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnFreeDishCNFyes",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnFreeDishCNFno",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnFreeDishCNFno",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnFreeDishCNFCnfm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnFreeDishCNFCnfm",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnFreeDishCNFCnfmCancel",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnFreeDishCNFCnfmCancel",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button30",
+        "type": "button",
+        "name": "ctl00$MasterBody$Button30",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnfocaddplan",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnfocaddplan",
+        "text": "Add",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button29",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button29",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnQrcodeConfirm",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnQrcodeConfirm",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_Button39",
+        "type": "submit",
+        "name": "ctl00$MasterBody$Button39",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnAutoRenewVC",
+        "type": "submit",
+        "name": "ctl00$MasterBody$btnAutoRenewVC",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "MasterBody_btnAutoRenewVCClose",
+        "type": "button",
+        "name": "ctl00$MasterBody$btnAutoRenewVCClose",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnGenChangePass",
+        "type": "submit",
+        "name": "ctl00$btnGenChangePass",
+        "text": "Change",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOKGenPass",
+        "type": "button",
+        "name": "ctl00$btnOKGenPass",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "dummy",
+        "type": "submit",
+        "name": "ctl00$dummy",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "BtnAcceptMiaterms",
+        "type": "submit",
+        "name": "ctl00$BtnAcceptMiaterms",
+        "text": "Proceed",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnaccetLater",
+        "type": "submit",
+        "name": "ctl00$btnaccetLater",
+        "text": "Remind Later",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "BtnRejectMiaterms",
+        "type": "submit",
+        "name": "ctl00$BtnRejectMiaterms",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "dummymia",
+        "type": "submit",
+        "name": "ctl00$dummymia",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "BtnAcceptMiatermsWB",
+        "type": "submit",
+        "name": "ctl00$BtnAcceptMiatermsWB",
+        "text": "Proceed",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "BtnRejectMiatermsWB",
+        "type": "submit",
+        "name": "ctl00$BtnRejectMiatermsWB",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btndummyreviewconfirm",
+        "type": "submit",
+        "name": "ctl00$btndummyreviewconfirm",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "Button4",
+        "type": "button",
+        "name": "ctl00$Button4",
+        "text": "Close",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOk",
+        "type": "submit",
+        "name": "ctl00$btnOk",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnSkip",
+        "type": "submit",
+        "name": "ctl00$btnSkip",
+        "text": "Skip",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOkNew",
+        "type": "submit",
+        "name": "ctl00$btnOkNew",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnDPAOk",
+        "type": "submit",
+        "name": "ctl00$btnDPAOk",
+        "text": "I Accept",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnDPASkip",
+        "type": "submit",
+        "name": "ctl00$btnDPASkip",
+        "text": "Skip",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnVerifyOk",
+        "type": "submit",
+        "name": "ctl00$btnVerifyOk",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnVerifyCancel",
+        "type": "submit",
+        "name": "ctl00$btnVerifyCancel",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOkMsg",
+        "type": "submit",
+        "name": "ctl00$btnOkMsg",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOtpOk",
+        "type": "submit",
+        "name": "ctl00$btnOtpOk",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOtpCancel",
+        "type": "submit",
+        "name": "ctl00$btnOtpCancel",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOtpOkNew",
+        "type": "submit",
+        "name": "ctl00$btnOtpOkNew",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnOtpCancelNew",
+        "type": "submit",
+        "name": "ctl00$btnOtpCancelNew",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnYesConfirm",
+        "type": "submit",
+        "name": "ctl00$btnYesConfirm",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnNoConfirm",
+        "type": "submit",
+        "name": "ctl00$btnNoConfirm",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnKYCOk",
+        "type": "submit",
+        "name": "ctl00$btnKYCOk",
+        "text": "OK",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnConfirm",
+        "type": "submit",
+        "name": "ctl00$btnConfirm",
+        "text": "Confirm",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "Button1",
+        "type": "submit",
+        "name": "ctl00$Button1",
+        "text": "Cancel",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "ImageButton1",
+        "type": "image",
+        "name": "ctl00$ImageButton1",
+        "text": "",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnVPA",
+        "type": "submit",
+        "name": "ctl00$btnVPA",
+        "text": "Submit",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnSession",
+        "type": "submit",
+        "name": "ctl00$btnSession",
+        "text": "Ok",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnYes",
+        "type": "submit",
+        "name": "ctl00$btnYes",
+        "text": "Yes",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "input",
+        "id": "btnNo",
+        "type": "submit",
+        "name": "ctl00$btnNo",
+        "text": "No",
+        "href": null,
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      }
+    ],
+    "links": [
+      {
+        "tag": "a",
+        "id": "changeimg",
+        "type": null,
+        "name": null,
+        "text": "Change Image",
+        "href": "javascript:void(0);",
+        "visible": true,
+        "bounds": {
+          "top": 132,
+          "height": 12
+        }
+      },
+      {
+        "tag": "a",
+        "id": "lnkimgupload",
+        "type": null,
+        "name": null,
+        "text": "",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkimgupload\", \"\", true, \"\", \"\", false, true))",
+        "visible": false,
+        "bounds": {
+          "top": 97,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": "lbChangePass",
+        "type": null,
+        "name": null,
+        "text": "Change Password",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lbChangePass\", \"\", true, \"\", \"\", false, true))",
+        "visible": true,
+        "bounds": {
+          "top": 187,
+          "height": 16
+        }
+      },
+      {
+        "tag": "a",
+        "id": "lnkLogOut",
+        "type": null,
+        "name": null,
+        "text": "Signout",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkLogOut\", \"\", true, \"\", \"\", false, true))",
+        "visible": true,
+        "bounds": {
+          "top": 187,
+          "height": 16
+        }
+      },
+      {
+        "tag": "a",
+        "id": null,
+        "type": null,
+        "name": null,
+        "text": "Home",
+        "href": "../Transaction/Home.aspx",
+        "visible": true,
+        "bounds": {
+          "top": 196,
+          "height": 21
+        }
+      },
+      {
+        "tag": "a",
+        "id": "MasterBody_Details",
+        "type": null,
+        "name": null,
+        "text": "Detail",
+        "href": "#Detailss",
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": "MasterBody_lnkDetail",
+        "type": null,
+        "name": null,
+        "text": "Customer Details",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$MasterBody$lnkDetail\", \"\", true, \"\", \"\", false, true))",
+        "visible": true,
+        "bounds": {
+          "top": 396,
+          "height": 28
+        }
+      },
+      {
+        "tag": "a",
+        "id": "MasterBody_lnkAddon1",
+        "type": null,
+        "name": null,
+        "text": "Main TV",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$MasterBody$lnkAddon1\", \"\", true, \"\", \"\", false, true))",
+        "visible": true,
+        "bounds": {
+          "top": 396,
+          "height": 28
+        }
+      },
+      {
+        "tag": "a",
+        "id": "MasterBody_lnkatag1",
+        "type": null,
+        "name": null,
+        "text": "",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$MasterBody$lnkatag1\", \"\", true, \"\", \"\", false, true))",
+        "visible": false,
+        "bounds": {
+          "top": 425,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": "MasterBody_HyperLink1",
+        "type": null,
+        "name": null,
+        "text": "E-Caf Report",
+        "href": "../Reports/rptEcafCustDetails.aspx?vc=N70195466134",
+        "visible": true,
+        "bounds": {
+          "top": 679,
+          "height": 21
+        }
+      },
+      {
+        "tag": "a",
+        "id": "MasterBody_lnkResendOtp",
+        "type": null,
+        "name": null,
+        "text": "Resend OTP",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$MasterBody$lnkResendOtp\", \"\", true, \"\", \"\", false, true))",
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": null,
+        "type": null,
+        "name": null,
+        "text": "Legal",
+        "href": "../Reports/rptHwaylcolegelDet.aspx",
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": "lnkResendOtp",
+        "type": null,
+        "name": null,
+        "text": "Resend OTP",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkResendOtp\", \"\", true, \"\", \"\", false, true))",
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": "lnkResendOtpNew",
+        "type": null,
+        "name": null,
+        "text": "Resend OTP",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkResendOtpNew\", \"\", true, \"\", \"\", false, true))",
+        "visible": false,
+        "bounds": {
+          "top": 0,
+          "height": 0
+        }
+      },
+      {
+        "tag": "a",
+        "id": "lnkFake",
+        "type": null,
+        "name": null,
+        "text": "",
+        "href": "javascript:WebForm_DoPostBackWithOptions(new WebForm_PostBackOptions(\"ctl00$lnkFake\", \"\", true, \"\", \"\", false, true))",
+        "visible": false,
+        "bounds": {
+          "top": 702,
+          "height": 0
+        }
+      }
+    ],
+    "sections": [
+      {
+        "tag": "div",
+        "id": "MasterBody_UpdatePanel1",
+        "class": "",
+        "top": 254,
+        "height": 440,
+        "child_buttons": [
+          {
+            "id": "MasterBody_btnSearch",
+            "text": "Search"
+          },
+          {
+            "id": "MasterBody_GridVC_btnServiceDt_0",
+            "text": "View"
+          },
+          {
+            "id": "MasterBody_btnModifyCust",
+            "text": "Modify Customer Detail"
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "id": "MasterBody_dynamiclink",
+        "class": "",
+        "top": 391,
+        "height": 325,
+        "child_buttons": [
+          {
+            "id": "MasterBody_GridVC_btnServiceDt_0",
+            "text": "View"
+          },
+          {
+            "id": "MasterBody_btnModifyCust",
+            "text": "Modify Customer Detail"
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "id": "tabs-1",
+        "class": "ui-tabs ui-widget ui-widget-content ui-corner-all",
+        "top": 391,
+        "height": 325,
+        "child_buttons": [
+          {
+            "id": "MasterBody_GridVC_btnServiceDt_0",
+            "text": "View"
+          },
+          {
+            "id": "MasterBody_btnModifyCust",
+            "text": "Modify Customer Detail"
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "id": "MasterBody_Detailss",
+        "class": "",
+        "top": 436,
+        "height": 269,
+        "child_buttons": [
+          {
+            "id": "MasterBody_GridVC_btnServiceDt_0",
+            "text": "View"
+          },
+          {
+            "id": "MasterBody_btnModifyCust",
+            "text": "Modify Customer Detail"
+          }
+        ]
+      },
+      {
+        "tag": "table",
+        "id": "MasterBody_tbl",
+        "class": "",
+        "top": 436,
+        "height": 269,
+        "child_buttons": [
+          {
+            "id": "MasterBody_GridVC_btnServiceDt_0",
+            "text": "View"
+          },
+          {
+            "id": "MasterBody_btnModifyCust",
+            "text": "Modify Customer Detail"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ─── Light mode (default) ──────────────────────────────────────── */
+:root {
+  color-scheme: light;
+  --color-bg:         #F4EFE6;
+  --color-surface:    #FFFFFF;
+  --color-surface-2:  #EDE8DF;
+  --color-border:     #DDD8CE;
+  --color-text:       #0A0A0F;
+  --color-text-muted: #6B7280;
+}
+
+/* ─── Dark mode ──────────────────────────────────────────────────── */
+.dark {
+  color-scheme: dark;
+  --color-bg:         #0A0A0F;
+  --color-surface:    #12121A;
+  --color-surface-2:  #181824;
+  --color-border:     #1E1E2E;
+  --color-text:       #F8F8FF;
+  --color-text-muted: #94A3B8;
+}
+
+/* ─── Base ───────────────────────────────────────────────────────── */
+html, body {
+  background: var(--color-bg);
+  color: var(--color-text);
+}
+
+body {
+  font-feature-settings: "rlig" 1, "calt" 1;
+  min-height: 100dvh;
+}
+
+::selection {
+  background: #6366F1;
+  color: #fff;
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+}
+
+/* ─── Utilities ──────────────────────────────────────────────────── */
+@layer utilities {
+  .glow-accent {
+    box-shadow: 0 0 0 1px rgba(99,102,241,.4), 0 8px 32px -8px rgba(99,102,241,.5);
+  }
+  /* Editorial headline number — used on boss dashboard */
+  .stat-hero {
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+  .stat-hero-sm {
+    font-size: clamp(1.75rem, 4vw, 2.5rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+  }
+}

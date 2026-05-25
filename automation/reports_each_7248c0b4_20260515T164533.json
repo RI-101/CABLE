@@ -1,0 +1,1569 @@
+[
+  {
+    "url": "https://hathway-connect.com/hathway8/Reports/rptserviceActDact.aspx",
+    "title": "HATHWAY",
+    "has_error": false,
+    "visible_inputs": 6,
+    "visible_buttons": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "ImgNotification",
+        "name": "ctl00$ImgNotification",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "ddlLang",
+        "name": "ctl00$ddlLang",
+        "placeholder": null,
+        "option_count": 9,
+        "sample_options": [
+          "English",
+          "Hindi",
+          "Gujarati",
+          "Bangla",
+          "Kannada",
+          "Malayalam",
+          "Marathi",
+          "Tamil"
+        ]
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtFrom",
+        "name": "ctl00$MasterBody$txtFrom",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtTo",
+        "name": "ctl00$MasterBody$txtTo",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "MasterBody_Ddlstatus",
+        "name": "ctl00$MasterBody$Ddlstatus",
+        "placeholder": null,
+        "option_count": 4,
+        "sample_options": [
+          "All",
+          "Activated",
+          "Deactivated",
+          "Terminated"
+        ]
+      },
+      {
+        "tag": "input",
+        "type": "button",
+        "id": "MasterBody_btnSubmit",
+        "name": "ctl00$MasterBody$btnSubmit",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      }
+    ],
+    "buttons": [
+      {
+        "type": null,
+        "id": null,
+        "text": "Back"
+      },
+      {
+        "type": "button",
+        "id": "MasterBody_btnSubmit",
+        "text": "Submit"
+      }
+    ],
+    "data_tables": [
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nService Activation Deactivation Report\n\n\nBack\nFrom"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Service Activation Deactivation Report\n\n\nBack\nFrom Date :  \n"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Service Activation Deactivation Report"
+        ],
+        "sample_rows": [
+          [
+            "Back\nFrom Date :  \n\u00a0\u00a0 To Date :  \n\u00a0\u00a0 Status : \nAll\nActivated"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 3,
+        "cols": 1,
+        "headers": [
+          "From Date :"
+        ],
+        "sample_rows": [
+          [
+            "To Date :"
+          ],
+          [
+            "Status : \nAll\nActivated\nDeactivated\nTerminated"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [
+            ""
+          ]
+        ]
+      }
+    ],
+    "body_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 1720.63 / Inventory Balance : 0\n Last Login : 15-05-2026 10:04 PM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKa",
+    "report_name": "Active/Inactive Service Status",
+    "report_url": "rptserviceActDact.aspx",
+    "category": "customer"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway8/ErrorPage.aspx?aspxerrorpath=/hathway8/Reports/rptCustomerMaster.aspx",
+    "title": "",
+    "has_error": true,
+    "visible_inputs": 0,
+    "visible_buttons": 0,
+    "inputs": [],
+    "buttons": [],
+    "data_tables": [],
+    "body_sample": "Sorry, something went wrong while processing your request!\nClick Here \u00a0to move back to previous page.",
+    "report_name": "Customer Master Report",
+    "report_url": "rptCustomerMaster.aspx",
+    "category": "customer"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway8/Reports/rptnoncasreport.aspx",
+    "title": "HATHWAY",
+    "has_error": false,
+    "visible_inputs": 2,
+    "visible_buttons": 1,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "ImgNotification",
+        "name": "ctl00$ImgNotification",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "ddlLang",
+        "name": "ctl00$ddlLang",
+        "placeholder": null,
+        "option_count": 9,
+        "sample_options": [
+          "English",
+          "Hindi",
+          "Gujarati",
+          "Bangla",
+          "Kannada",
+          "Malayalam",
+          "Marathi",
+          "Tamil"
+        ]
+      }
+    ],
+    "buttons": [],
+    "data_tables": [
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nReport Details\n\n\nCustomer Last Five Transactions\n\t"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Report Details\n\n\nCustomer Last Five Transactions\n\t\nBulk Tran"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Report Details"
+        ],
+        "sample_rows": [
+          [
+            "Customer Last Five Transactions\n\t\nBulk Transaction Report\n\n\n"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "MasterBody_xDlstState",
+        "rows": 20,
+        "cols": 2,
+        "headers": [
+          "Customer Last Five Transactions",
+          "Bulk Transaction Report"
+        ],
+        "sample_rows": [
+          [
+            "Receipt Entry Report",
+            "Customer Auto Renewal"
+          ],
+          [
+            "Transaction Report",
+            "Bulk Discount Report"
+          ],
+          [
+            "LCO Party Ledger Report",
+            "Bulk Upload Process"
+          ]
+        ]
+      }
+    ],
+    "body_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 1720.63 / Inventory Balance : 0\n Last Login : 15-05-2026 10:04 PM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKa",
+    "report_name": "Non-CAS Report Hub",
+    "report_url": "rptnoncasreport.aspx",
+    "category": "index"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway8/Reports/rptExpiry.aspx",
+    "title": "HATHWAY",
+    "has_error": false,
+    "visible_inputs": 10,
+    "visible_buttons": 5,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "ImgNotification",
+        "name": "ctl00$ImgNotification",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "ddlLang",
+        "name": "ctl00$ddlLang",
+        "placeholder": null,
+        "option_count": 9,
+        "sample_options": [
+          "English",
+          "Hindi",
+          "Gujarati",
+          "Bangla",
+          "Kannada",
+          "Malayalam",
+          "Marathi",
+          "Tamil"
+        ]
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtFrom",
+        "name": "ctl00$MasterBody$txtFrom",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtTo",
+        "name": "ctl00$MasterBody$txtTo",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "MasterBody_ddlPackage",
+        "name": "ctl00$MasterBody$ddlPackage",
+        "placeholder": null,
+        "option_count": 6,
+        "sample_options": [
+          "All",
+          "Basic",
+          "Hathway Bouquet",
+          "Broadcaster Bouquet",
+          "Ala-Carte",
+          "NCF(Excl. NCF 1)"
+        ]
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "id": "MasterBody_RadSearchby_1",
+        "name": "ctl00$MasterBody$RadSearchby",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtsearchpara",
+        "name": "ctl00$MasterBody$txtsearchpara",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "submit",
+        "id": "MasterBody_btnSubmit",
+        "name": "ctl00$MasterBody$btnSubmit",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "submit",
+        "id": "MasterBody_Button2",
+        "name": "ctl00$MasterBody$Button2",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "MasterBody_imgUpdateProgress2",
+        "name": "ctl00$MasterBody$imgUpdateProgress2",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      }
+    ],
+    "buttons": [
+      {
+        "type": null,
+        "id": null,
+        "text": "Back"
+      },
+      {
+        "type": "submit",
+        "id": "MasterBody_btnSubmit",
+        "text": "Submit"
+      },
+      {
+        "type": "submit",
+        "id": "MasterBody_Button2",
+        "text": "Reset"
+      },
+      {
+        "type": "image",
+        "id": "MasterBody_imgUpdateProgress2",
+        "text": ""
+      }
+    ],
+    "data_tables": [
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nPlan Expiry Report\n\n\nBack\n\u00a0\u00a0\u00a0 From Date :  \n\u00a0\u00a0\u00a0 \u00a0\u00a0"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Plan Expiry Report\n\n\nBack\n\u00a0\u00a0\u00a0 From Date :  \n\u00a0\u00a0\u00a0 \u00a0\u00a0 To Date :"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Plan Expiry Report"
+        ],
+        "sample_rows": [
+          [
+            "Back\n\u00a0\u00a0\u00a0 From Date :  \n\u00a0\u00a0\u00a0 \u00a0\u00a0 To Date :  \nPackage : \u00a0\nAll\nBa"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 3,
+        "cols": 1,
+        "headers": [
+          "From Date :"
+        ],
+        "sample_rows": [
+          [
+            "To Date :"
+          ],
+          [
+            "Package : \u00a0\nAll\nBasic\nHathway Bouquet\nBroadcaster Bouquet\nAl"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [
+            ""
+          ]
+        ]
+      }
+    ],
+    "body_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 1720.63 / Inventory Balance : 0\n Last Login : 15-05-2026 10:04 PM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKa",
+    "report_name": "Plan Expiry Report",
+    "report_url": "rptExpiry.aspx",
+    "category": "subscription"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway8/Reports/rptLCOAllDetailsNew.aspx",
+    "title": "HATHWAY",
+    "has_error": false,
+    "visible_inputs": 5,
+    "visible_buttons": 4,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "ImgNotification",
+        "name": "ctl00$ImgNotification",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "ddlLang",
+        "name": "ctl00$ddlLang",
+        "placeholder": null,
+        "option_count": 9,
+        "sample_options": [
+          "English",
+          "Hindi",
+          "Gujarati",
+          "Bangla",
+          "Kannada",
+          "Malayalam",
+          "Marathi",
+          "Tamil"
+        ]
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "MasterBody_ddlLco",
+        "name": "ctl00$MasterBody$ddlLco",
+        "placeholder": null,
+        "option_count": 1,
+        "sample_options": [
+          "(1339024711)SRI MAHALAKSHMI CABLE NETWOR"
+        ]
+      },
+      {
+        "tag": "input",
+        "type": "button",
+        "id": "MasterBody_btnSearch",
+        "name": "ctl00$MasterBody$btnSearch",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "MasterBody_imgUpdateProgress2",
+        "name": "ctl00$MasterBody$imgUpdateProgress2",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      }
+    ],
+    "buttons": [
+      {
+        "type": null,
+        "id": null,
+        "text": "Back"
+      },
+      {
+        "type": "button",
+        "id": "MasterBody_btnSearch",
+        "text": "Search"
+      },
+      {
+        "type": "image",
+        "id": "MasterBody_imgUpdateProgress2",
+        "text": ""
+      }
+    ],
+    "data_tables": [
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nTransactions Summary\n\n\nBack\nLCO *\t\u00a0\t\n(1339024711)S"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Transactions Summary\n\n\nBack\nLCO *\t\u00a0\t\n(1339024711)SRI MAHALAK"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Transactions Summary"
+        ],
+        "sample_rows": [
+          [
+            "Back\nLCO *\t\u00a0\t\n(1339024711)SRI MAHALAKSHMI CABLE NETWORK"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 4,
+        "headers": [
+          "LCO *",
+          "",
+          "(1339024711)SRI MAHALAKSHMI CABLE NETWOR",
+          ""
+        ],
+        "sample_rows": [
+          [
+            ""
+          ]
+        ]
+      }
+    ],
+    "body_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 1720.63 / Inventory Balance : 0\n Last Login : 15-05-2026 10:04 PM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKa",
+    "report_name": "Transaction Summary",
+    "report_url": "rptLCOAllDetailsNew.aspx",
+    "category": "transaction"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway8/ErrorPage.aspx?aspxerrorpath=/hathway8/Reports/rptAvailableBalance.aspx",
+    "title": "",
+    "has_error": true,
+    "visible_inputs": 0,
+    "visible_buttons": 0,
+    "inputs": [],
+    "buttons": [],
+    "data_tables": [],
+    "body_sample": "Sorry, something went wrong while processing your request!\nClick Here \u00a0to move back to previous page.",
+    "report_name": "Available Balance Report (LCO wise)",
+    "report_url": "rptAvailableBalance.aspx",
+    "category": "finance"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway8/Reports/RptConsolidatedStatement.aspx",
+    "title": "HATHWAY",
+    "has_error": false,
+    "visible_inputs": 5,
+    "visible_buttons": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "ImgNotification",
+        "name": "ctl00$ImgNotification",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "ddlLang",
+        "name": "ctl00$ddlLang",
+        "placeholder": null,
+        "option_count": 9,
+        "sample_options": [
+          "English",
+          "Hindi",
+          "Gujarati",
+          "Bangla",
+          "Kannada",
+          "Malayalam",
+          "Marathi",
+          "Tamil"
+        ]
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtfromdate",
+        "name": "ctl00$MasterBody$txtfromdate",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtTodate",
+        "name": "ctl00$MasterBody$txtTodate",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "submit",
+        "id": "MasterBody_btnSubmit",
+        "name": "ctl00$MasterBody$btnSubmit",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      }
+    ],
+    "buttons": [
+      {
+        "type": null,
+        "id": null,
+        "text": "Back"
+      },
+      {
+        "type": "submit",
+        "id": "MasterBody_btnSubmit",
+        "text": "Submit"
+      }
+    ],
+    "data_tables": [
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nAccount Statement\n\n\nBack\nFrom Month\t:\t\nTo Month\t:"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Account Statement\n\n\nBack\nFrom Month\t:\t\nTo Month\t:"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Account Statement"
+        ],
+        "sample_rows": [
+          [
+            "Back\nFrom Month\t:\t\nTo Month\t:"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 3,
+        "headers": [
+          "From Month",
+          ":",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "To Month",
+            ":",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [
+            ""
+          ]
+        ]
+      }
+    ],
+    "body_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 1720.63 / Inventory Balance : 0\n Last Login : 15-05-2026 10:04 PM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKa",
+    "report_name": "Consolidated LCO Statement",
+    "report_url": "RptConsolidatedStatement.aspx",
+    "category": "finance"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway8/Reports/rptCustomerMasterSummaryReport.aspx",
+    "title": "HATHWAY",
+    "has_error": false,
+    "visible_inputs": 3,
+    "visible_buttons": 2,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "ImgNotification",
+        "name": "ctl00$ImgNotification",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "ddlLang",
+        "name": "ctl00$ddlLang",
+        "placeholder": null,
+        "option_count": 9,
+        "sample_options": [
+          "English",
+          "Hindi",
+          "Gujarati",
+          "Bangla",
+          "Kannada",
+          "Malayalam",
+          "Marathi",
+          "Tamil"
+        ]
+      },
+      {
+        "tag": "input",
+        "type": "button",
+        "id": "MasterBody_btnGenerateExcel",
+        "name": "ctl00$MasterBody$btnGenerateExcel",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      }
+    ],
+    "buttons": [
+      {
+        "type": "button",
+        "id": "MasterBody_btnGenerateExcel",
+        "text": "Generate Excel"
+      }
+    ],
+    "data_tables": [
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nCUSTOMER MASTER SUMMARY REPORT"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "CUSTOMER MASTER SUMMARY REPORT"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "CUSTOMER MASTER SUMMARY REPORT"
+        ],
+        "sample_rows": [
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      }
+    ],
+    "body_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 1720.63 / Inventory Balance : 0\n Last Login : 15-05-2026 10:04 PM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKa",
+    "report_name": "CUSTOMER MASTER SUMMARY REPORT",
+    "report_url": "rptCustomerMasterSummaryReport.aspx",
+    "category": "customer"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway8/Reports/rptExpired.aspx",
+    "title": "HATHWAY",
+    "has_error": false,
+    "visible_inputs": 9,
+    "visible_buttons": 4,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "ImgNotification",
+        "name": "ctl00$ImgNotification",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "ddlLang",
+        "name": "ctl00$ddlLang",
+        "placeholder": null,
+        "option_count": 9,
+        "sample_options": [
+          "English",
+          "Hindi",
+          "Gujarati",
+          "Bangla",
+          "Kannada",
+          "Malayalam",
+          "Marathi",
+          "Tamil"
+        ]
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "id": "MasterBody_rodserch_0",
+        "name": "ctl00$MasterBody$rodserch",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "id": "MasterBody_rodserch_1",
+        "name": "ctl00$MasterBody$rodserch",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtaccvc",
+        "name": "ctl00$MasterBody$txtaccvc",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtFrom",
+        "name": "ctl00$MasterBody$txtFrom",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtTo",
+        "name": "ctl00$MasterBody$txtTo",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "button",
+        "id": "MasterBody_btnSubmit",
+        "name": "ctl00$MasterBody$btnSubmit",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "MasterBody_imgUpdateProgress2",
+        "name": "ctl00$MasterBody$imgUpdateProgress2",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      }
+    ],
+    "buttons": [
+      {
+        "type": null,
+        "id": null,
+        "text": "Back"
+      },
+      {
+        "type": "button",
+        "id": "MasterBody_btnSubmit",
+        "text": "Submit"
+      },
+      {
+        "type": "image",
+        "id": "MasterBody_imgUpdateProgress2",
+        "text": ""
+      }
+    ],
+    "data_tables": [
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nExpired Report\n\n\nBack\n\n\nSearch by :\t\nAccount\tVC/MA"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Expired Report\n\n\nBack\n\n\nSearch by :\t\nAccount\tVC/MAC\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\n\n"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Expired Report"
+        ],
+        "sample_rows": [
+          [
+            "Back\n\n\nSearch by :\t\nAccount\tVC/MAC\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\n\nFrom Date :\t \tTo "
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Search by :",
+          "Account\tVC/MAC"
+        ],
+        "sample_rows": [
+          [
+            "From Date :",
+            "",
+            "To Date :",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [
+            ""
+          ]
+        ]
+      }
+    ],
+    "body_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 1720.63 / Inventory Balance : 0\n Last Login : 15-05-2026 10:04 PM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKa",
+    "report_name": "Expired Report",
+    "report_url": "rptExpired.aspx",
+    "category": "subscription"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway8/Reports/rptExpiry_new.aspx",
+    "title": "HATHWAY",
+    "has_error": false,
+    "visible_inputs": 10,
+    "visible_buttons": 5,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "ImgNotification",
+        "name": "ctl00$ImgNotification",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "ddlLang",
+        "name": "ctl00$ddlLang",
+        "placeholder": null,
+        "option_count": 9,
+        "sample_options": [
+          "English",
+          "Hindi",
+          "Gujarati",
+          "Bangla",
+          "Kannada",
+          "Malayalam",
+          "Marathi",
+          "Tamil"
+        ]
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtFrom",
+        "name": "ctl00$MasterBody$txtFrom",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtTo",
+        "name": "ctl00$MasterBody$txtTo",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "MasterBody_ddlPackage",
+        "name": "ctl00$MasterBody$ddlPackage",
+        "placeholder": null,
+        "option_count": 6,
+        "sample_options": [
+          "All",
+          "Basic",
+          "Hathway Bouquet",
+          "Broadcaster Bouquet",
+          "Ala-Carte",
+          "NCF(Excl.NCF 1)"
+        ]
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "id": "MasterBody_RadSearchby_1",
+        "name": "ctl00$MasterBody$RadSearchby",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "text",
+        "id": "MasterBody_txtsearchpara",
+        "name": "ctl00$MasterBody$txtsearchpara",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "submit",
+        "id": "MasterBody_btnSubmit",
+        "name": "ctl00$MasterBody$btnSubmit",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "submit",
+        "id": "MasterBody_Button2",
+        "name": "ctl00$MasterBody$Button2",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "MasterBody_imgUpdateProgress2",
+        "name": "ctl00$MasterBody$imgUpdateProgress2",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      }
+    ],
+    "buttons": [
+      {
+        "type": null,
+        "id": null,
+        "text": "Back"
+      },
+      {
+        "type": "submit",
+        "id": "MasterBody_btnSubmit",
+        "text": "Submit"
+      },
+      {
+        "type": "submit",
+        "id": "MasterBody_Button2",
+        "text": "Reset"
+      },
+      {
+        "type": "image",
+        "id": "MasterBody_imgUpdateProgress2",
+        "text": ""
+      }
+    ],
+    "data_tables": [
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nTop Up Required Report\n\n\nBack\n\u00a0\u00a0\u00a0 From Date :  \n\u00a0\u00a0"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Top Up Required Report\n\n\nBack\n\u00a0\u00a0\u00a0 From Date :  \n\u00a0\u00a0\u00a0 \u00a0\u00a0 To Da"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Top Up Required Report"
+        ],
+        "sample_rows": [
+          [
+            "Back\n\u00a0\u00a0\u00a0 From Date :  \n\u00a0\u00a0\u00a0 \u00a0\u00a0 To Date :  \nPackage : \u00a0\nAll\nBa"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 3,
+        "cols": 1,
+        "headers": [
+          "From Date :"
+        ],
+        "sample_rows": [
+          [
+            "To Date :"
+          ],
+          [
+            "Package : \u00a0\nAll\nBasic\nHathway Bouquet\nBroadcaster Bouquet\nAl"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [
+            ""
+          ]
+        ]
+      }
+    ],
+    "body_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 1720.63 / Inventory Balance : 0\n Last Login : 15-05-2026 10:04 PM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKa",
+    "report_name": "Top Up Required Report",
+    "report_url": "rptExpiry_new.aspx",
+    "category": "subscription"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway8/ErrorPage.aspx?aspxerrorpath=/hathway8/Reports/rptTransaction.aspx",
+    "title": "",
+    "has_error": true,
+    "visible_inputs": 0,
+    "visible_buttons": 0,
+    "inputs": [],
+    "buttons": [],
+    "data_tables": [],
+    "body_sample": "Sorry, something went wrong while processing your request!\nClick Here \u00a0to move back to previous page.",
+    "report_name": "Transaction Report",
+    "report_url": "rptTransaction.aspx",
+    "category": "transaction"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway8/Reports/rptOAPComplaint.aspx",
+    "title": "HATHWAY",
+    "has_error": false,
+    "visible_inputs": 5,
+    "visible_buttons": 3,
+    "inputs": [
+      {
+        "tag": "input",
+        "type": "image",
+        "id": "ImgNotification",
+        "name": "ctl00$ImgNotification",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "select",
+        "type": null,
+        "id": "ddlLang",
+        "name": "ctl00$ddlLang",
+        "placeholder": null,
+        "option_count": 9,
+        "sample_options": [
+          "English",
+          "Hindi",
+          "Gujarati",
+          "Bangla",
+          "Kannada",
+          "Malayalam",
+          "Marathi",
+          "Tamil"
+        ]
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "id": "MasterBody_rbnlSearchBY_0",
+        "name": "ctl00$MasterBody$rbnlSearchBY",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "radio",
+        "id": "MasterBody_rbnlSearchBY_1",
+        "name": "ctl00$MasterBody$rbnlSearchBY",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      },
+      {
+        "tag": "input",
+        "type": "submit",
+        "id": "MasterBody_btnsubmit",
+        "name": "ctl00$MasterBody$btnsubmit",
+        "placeholder": null,
+        "option_count": null,
+        "sample_options": null
+      }
+    ],
+    "buttons": [
+      {
+        "type": "submit",
+        "id": "MasterBody_btnsubmit",
+        "text": "Submit"
+      },
+      {
+        "type": null,
+        "id": null,
+        "text": "Back"
+      }
+    ],
+    "data_tables": [
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nComplaint Management\n\n\n\n\nLCO Wise\tCustomer Wise\n\n\n"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Complaint Management\n\n\n\n\nLCO Wise\tCustomer Wise\n\n\n\n\nBack"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Complaint Management"
+        ],
+        "sample_rows": [
+          [
+            "LCO Wise\tCustomer Wise\n\n\n\n\nBack"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      }
+    ],
+    "body_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 1720.63 / Inventory Balance : 0\n Last Login : 15-05-2026 10:04 PM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKa",
+    "report_name": "Complaint Management",
+    "report_url": "rptOAPComplaint.aspx",
+    "category": "support"
+  }
+]

@@ -1,0 +1,1846 @@
+[
+  {
+    "url": "https://hathway-connect.com/hathway3/Reports/rptSelfHelpTool.aspx",
+    "title": "HATHWAY",
+    "error_message": null,
+    "scroll_height": 900,
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "Session Time Left 09:58"
+        ],
+        "sample_rows": [
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login ",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTami"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nSelf Help Tool\n\n\nHelp Guide for common issues-Hath"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Self Help Tool\n\n\nHelp Guide for common issues-Hathway"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Self Help Tool"
+        ],
+        "sample_rows": [
+          [
+            "Help Guide for common issues-Hathway"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "MasterBody_xDlstState",
+        "rows": 1,
+        "cols": 1,
+        "headers": [
+          "Help Guide for common issues-Hathway"
+        ],
+        "sample_rows": []
+      }
+    ],
+    "selects": [
+      {
+        "id": "ddlLang",
+        "label": null,
+        "option_count": 9,
+        "sample_options": [
+          {
+            "value": "0",
+            "text": "English"
+          },
+          {
+            "value": "1",
+            "text": "Hindi"
+          },
+          {
+            "value": "2",
+            "text": "Gujarati"
+          },
+          {
+            "value": "3",
+            "text": "Bangla"
+          },
+          {
+            "value": "4",
+            "text": "Kannada"
+          },
+          {
+            "value": "5",
+            "text": "Malayalam"
+          },
+          {
+            "value": "6",
+            "text": "Marathi"
+          },
+          {
+            "value": "7",
+            "text": "Tamil"
+          },
+          {
+            "value": "8",
+            "text": "Telugu"
+          }
+        ]
+      }
+    ],
+    "buttons": [],
+    "body_text_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:44 AM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKan",
+    "label": "Self Help Tool",
+    "target": "https://hathway-connect.com/hathway3/Reports/rptSelfHelpTool.aspx"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway3/Reports/rptnoncasreport.aspx",
+    "title": "HATHWAY",
+    "error_message": null,
+    "scroll_height": 900,
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "Session Time Left 09:58"
+        ],
+        "sample_rows": [
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login ",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTami"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nReport Details\n\n\nCustomer Last Five Transactions\n\t"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Report Details\n\n\nCustomer Last Five Transactions\n\t\nBulk Tran"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Report Details"
+        ],
+        "sample_rows": [
+          [
+            "Customer Last Five Transactions\n\t\nBulk Transaction Report\n\n\n"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "cols": 1,
+        "headers": [
+          "Customer Last Five Transactions\n\t\nBulk T"
+        ],
+        "sample_rows": []
+      },
+      {
+        "id": "MasterBody_xDlstState",
+        "rows": 20,
+        "cols": 2,
+        "headers": [
+          "Customer Last Five Transactions",
+          "Bulk Transaction Report"
+        ],
+        "sample_rows": [
+          [
+            "Receipt Entry Report",
+            "Customer Auto Renewal"
+          ],
+          [
+            "Transaction Report",
+            "Bulk Discount Report"
+          ],
+          [
+            "LCO Party Ledger Report",
+            "Bulk Upload Process"
+          ],
+          [
+            "Global Search",
+            "Bulk File Process Status"
+          ],
+          [
+            "Available Balance Report(Lco wise)",
+            "Customer Master Report"
+          ]
+        ]
+      }
+    ],
+    "selects": [
+      {
+        "id": "ddlLang",
+        "label": null,
+        "option_count": 9,
+        "sample_options": [
+          {
+            "value": "0",
+            "text": "English"
+          },
+          {
+            "value": "1",
+            "text": "Hindi"
+          },
+          {
+            "value": "2",
+            "text": "Gujarati"
+          },
+          {
+            "value": "3",
+            "text": "Bangla"
+          },
+          {
+            "value": "4",
+            "text": "Kannada"
+          },
+          {
+            "value": "5",
+            "text": "Malayalam"
+          },
+          {
+            "value": "6",
+            "text": "Marathi"
+          },
+          {
+            "value": "7",
+            "text": "Tamil"
+          },
+          {
+            "value": "8",
+            "text": "Telugu"
+          }
+        ]
+      }
+    ],
+    "buttons": [],
+    "body_text_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:44 AM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKan",
+    "label": "Non-CAS report",
+    "target": "https://hathway-connect.com/hathway3/Reports/rptnoncasreport.aspx"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway3/Reports/rptHwaylcolegelDet.aspx",
+    "title": "HATHWAY",
+    "error_message": null,
+    "scroll_height": 900,
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "Session Time Left 09:58"
+        ],
+        "sample_rows": [
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login ",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTami"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nLegal Content\n\n\nSIA Agreement File\nDigitally Accep"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Legal Content\n\n\nSIA Agreement File\nDigitally Accepted MIA Ag"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Legal Content"
+        ],
+        "sample_rows": [
+          [
+            "SIA Agreement File\nDigitally Accepted MIA Agreement | MIA_RE"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 1,
+        "headers": [
+          "SIA Agreement File"
+        ],
+        "sample_rows": [
+          [
+            "Digitally Accepted MIA Agreement | MIA_REBAL"
+          ]
+        ]
+      },
+      {
+        "id": "MasterBody_xDlstState",
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "OTT Plan Offerings"
+        ],
+        "sample_rows": [
+          [
+            "Advisory-17.01.2025"
+          ],
+          [
+            "ADVISORY"
+          ],
+          [
+            "MIB LCO registration video"
+          ],
+          [
+            "Detail of JV having MSO License"
+          ],
+          [
+            "Requisition of Registration Details and Certificate of Regis"
+          ]
+        ]
+      }
+    ],
+    "selects": [
+      {
+        "id": "ddlLang",
+        "label": null,
+        "option_count": 9,
+        "sample_options": [
+          {
+            "value": "0",
+            "text": "English"
+          },
+          {
+            "value": "1",
+            "text": "Hindi"
+          },
+          {
+            "value": "2",
+            "text": "Gujarati"
+          },
+          {
+            "value": "3",
+            "text": "Bangla"
+          },
+          {
+            "value": "4",
+            "text": "Kannada"
+          },
+          {
+            "value": "5",
+            "text": "Malayalam"
+          },
+          {
+            "value": "6",
+            "text": "Marathi"
+          },
+          {
+            "value": "7",
+            "text": "Tamil"
+          },
+          {
+            "value": "8",
+            "text": "Telugu"
+          }
+        ]
+      }
+    ],
+    "buttons": [],
+    "body_text_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:44 AM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKan",
+    "label": "Legal details",
+    "target": "https://hathway-connect.com/hathway3/Reports/rptHwaylcolegelDet.aspx"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway3/Reports/rptEcafCustDetails.aspx?vc=N70195466134",
+    "title": "HATHWAY",
+    "error_message": null,
+    "scroll_height": 900,
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "Session Time Left 09:58"
+        ],
+        "sample_rows": [
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login ",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTami"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nECAF Report\n\n\nBack\n\n\nNo ECAF found for the custome"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "ECAF Report\n\n\nBack\n\n\nNo ECAF found for the customer"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "ECAF Report"
+        ],
+        "sample_rows": [
+          [
+            "Back\n\n\nNo ECAF found for the customer"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [
+            "No ECAF found for the customer"
+          ]
+        ]
+      }
+    ],
+    "selects": [
+      {
+        "id": "ddlLang",
+        "label": null,
+        "option_count": 9,
+        "sample_options": [
+          {
+            "value": "0",
+            "text": "English"
+          },
+          {
+            "value": "1",
+            "text": "Hindi"
+          },
+          {
+            "value": "2",
+            "text": "Gujarati"
+          },
+          {
+            "value": "3",
+            "text": "Bangla"
+          },
+          {
+            "value": "4",
+            "text": "Kannada"
+          },
+          {
+            "value": "5",
+            "text": "Malayalam"
+          },
+          {
+            "value": "6",
+            "text": "Marathi"
+          },
+          {
+            "value": "7",
+            "text": "Tamil"
+          },
+          {
+            "value": "8",
+            "text": "Telugu"
+          }
+        ]
+      }
+    ],
+    "buttons": [
+      {
+        "id": null,
+        "text": "Back"
+      }
+    ],
+    "body_text_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:44 AM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKan",
+    "label": "E-CAF for sample STB",
+    "target": "https://hathway-connect.com/hathway3/Reports/rptEcafCustDetails.aspx?vc=N70195466134"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway3/Master/frmDashboard_hwc.aspx",
+    "title": "HATHWAY",
+    "error_message": null,
+    "scroll_height": 900,
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "Session Time Left 09:58"
+        ],
+        "sample_rows": [
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login ",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTami"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nDashboard\n\n\nBase SummaryFinancial SummaryDashboard"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Dashboard\n\n\nBase SummaryFinancial SummaryDashboard\nLast Refr"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Dashboard"
+        ],
+        "sample_rows": [
+          [
+            "Base SummaryFinancial SummaryDashboard\nLast Refreshed : 15-0"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      }
+    ],
+    "selects": [
+      {
+        "id": "ddlLang",
+        "label": null,
+        "option_count": 9,
+        "sample_options": [
+          {
+            "value": "0",
+            "text": "English"
+          },
+          {
+            "value": "1",
+            "text": "Hindi"
+          },
+          {
+            "value": "2",
+            "text": "Gujarati"
+          },
+          {
+            "value": "3",
+            "text": "Bangla"
+          },
+          {
+            "value": "4",
+            "text": "Kannada"
+          },
+          {
+            "value": "5",
+            "text": "Malayalam"
+          },
+          {
+            "value": "6",
+            "text": "Marathi"
+          },
+          {
+            "value": "7",
+            "text": "Tamil"
+          },
+          {
+            "value": "8",
+            "text": "Telugu"
+          }
+        ]
+      }
+    ],
+    "buttons": [],
+    "body_text_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:44 AM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKan",
+    "label": "Master dashboard",
+    "target": "https://hathway-connect.com/hathway3/Master/frmDashboard_hwc.aspx"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway3/Transaction/TransBalanceManagementPages.aspx",
+    "title": "HATHWAY",
+    "error_message": null,
+    "scroll_height": 900,
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "Session Time Left 09:58"
+        ],
+        "sample_rows": [
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login ",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTami"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nBalance Management"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Balance Management"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Balance Management"
+        ],
+        "sample_rows": [
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "cols": 5,
+        "headers": [
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "sample_rows": []
+      }
+    ],
+    "selects": [
+      {
+        "id": "ddlLang",
+        "label": null,
+        "option_count": 9,
+        "sample_options": [
+          {
+            "value": "0",
+            "text": "English"
+          },
+          {
+            "value": "1",
+            "text": "Hindi"
+          },
+          {
+            "value": "2",
+            "text": "Gujarati"
+          },
+          {
+            "value": "3",
+            "text": "Bangla"
+          },
+          {
+            "value": "4",
+            "text": "Kannada"
+          },
+          {
+            "value": "5",
+            "text": "Malayalam"
+          },
+          {
+            "value": "6",
+            "text": "Marathi"
+          },
+          {
+            "value": "7",
+            "text": "Tamil"
+          },
+          {
+            "value": "8",
+            "text": "Telugu"
+          }
+        ]
+      }
+    ],
+    "buttons": [],
+    "body_text_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:44 AM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKan",
+    "label": "Balance Management",
+    "target": "https://hathway-connect.com/hathway3/Transaction/TransBalanceManagementPages.aspx"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway3/Transaction/TransBulkPages.aspx",
+    "title": "HATHWAY",
+    "error_message": null,
+    "scroll_height": 900,
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "Session Time Left 09:56"
+        ],
+        "sample_rows": [
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login ",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTami"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nBulk Management\n\n\nBulk Transaction Bulk Scheduler "
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Bulk Management\n\n\nBulk Transaction Bulk Scheduler Transactio"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Bulk Management"
+        ],
+        "sample_rows": [
+          [
+            "Bulk Transaction Bulk Scheduler Transaction\n\t\t\nBulk Active/D"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "cols": 1,
+        "headers": [
+          "Bulk Transaction Bulk Scheduler Transact"
+        ],
+        "sample_rows": []
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 5,
+        "headers": [
+          "",
+          "",
+          "Bulk Active/Deactive",
+          "Bulk Auto Renewal",
+          "Bulk Customer Creation"
+        ],
+        "sample_rows": [
+          [
+            "",
+            "",
+            "",
+            "Bulk NCF Activation"
+          ]
+        ]
+      }
+    ],
+    "selects": [
+      {
+        "id": "ddlLang",
+        "label": null,
+        "option_count": 9,
+        "sample_options": [
+          {
+            "value": "0",
+            "text": "English"
+          },
+          {
+            "value": "1",
+            "text": "Hindi"
+          },
+          {
+            "value": "2",
+            "text": "Gujarati"
+          },
+          {
+            "value": "3",
+            "text": "Bangla"
+          },
+          {
+            "value": "4",
+            "text": "Kannada"
+          },
+          {
+            "value": "5",
+            "text": "Malayalam"
+          },
+          {
+            "value": "6",
+            "text": "Marathi"
+          },
+          {
+            "value": "7",
+            "text": "Tamil"
+          },
+          {
+            "value": "8",
+            "text": "Telugu"
+          }
+        ]
+      }
+    ],
+    "buttons": [],
+    "body_text_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:56\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:44 AM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKan",
+    "label": "Bulk operations",
+    "target": "https://hathway-connect.com/hathway3/Transaction/TransBulkPages.aspx"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway3/Transaction/frmInventoryManu.aspx",
+    "title": "HATHWAY",
+    "error_message": null,
+    "scroll_height": 900,
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "Session Time Left 09:58"
+        ],
+        "sample_rows": [
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login ",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTami"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nInventory Management\n\n\n\nInventory Workorder Status"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Inventory Management\n\n\n\nInventory Workorder Status\t\nInventor"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Inventory Management"
+        ],
+        "sample_rows": [
+          [
+            "Inventory Workorder Status\t\nInventory Online Payment\t\nNew Wo"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "cols": 6,
+        "headers": [
+          "Inventory Workorder Status",
+          "Inventory Online Payment",
+          "New Workorder Requisition",
+          "Balance Transafer",
+          "Device return Journey",
+          "Asset Return"
+        ],
+        "sample_rows": []
+      }
+    ],
+    "selects": [
+      {
+        "id": "ddlLang",
+        "label": null,
+        "option_count": 9,
+        "sample_options": [
+          {
+            "value": "0",
+            "text": "English"
+          },
+          {
+            "value": "1",
+            "text": "Hindi"
+          },
+          {
+            "value": "2",
+            "text": "Gujarati"
+          },
+          {
+            "value": "3",
+            "text": "Bangla"
+          },
+          {
+            "value": "4",
+            "text": "Kannada"
+          },
+          {
+            "value": "5",
+            "text": "Malayalam"
+          },
+          {
+            "value": "6",
+            "text": "Marathi"
+          },
+          {
+            "value": "7",
+            "text": "Tamil"
+          },
+          {
+            "value": "8",
+            "text": "Telugu"
+          }
+        ]
+      }
+    ],
+    "buttons": [],
+    "body_text_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:44 AM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKan",
+    "label": "Inventory",
+    "target": "https://hathway-connect.com/hathway3/Transaction/frmInventoryManu.aspx"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway3/Transaction/frmSelfcare.aspx",
+    "title": "HATHWAY",
+    "error_message": null,
+    "scroll_height": 900,
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "Session Time Left 09:58"
+        ],
+        "sample_rows": [
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login ",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTami"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nSelfcare\n\n\nEnable Online Payment for Customer\tOnli"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Selfcare\n\n\nEnable Online Payment for Customer\tOnline Payment"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Selfcare"
+        ],
+        "sample_rows": [
+          [
+            "Enable Online Payment for Customer\tOnline Payment TCS Report"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "cols": 1,
+        "headers": [
+          "Enable Online Payment for Customer\tOnlin"
+        ],
+        "sample_rows": []
+      }
+    ],
+    "selects": [
+      {
+        "id": "ddlLang",
+        "label": null,
+        "option_count": 9,
+        "sample_options": [
+          {
+            "value": "0",
+            "text": "English"
+          },
+          {
+            "value": "1",
+            "text": "Hindi"
+          },
+          {
+            "value": "2",
+            "text": "Gujarati"
+          },
+          {
+            "value": "3",
+            "text": "Bangla"
+          },
+          {
+            "value": "4",
+            "text": "Kannada"
+          },
+          {
+            "value": "5",
+            "text": "Malayalam"
+          },
+          {
+            "value": "6",
+            "text": "Marathi"
+          },
+          {
+            "value": "7",
+            "text": "Tamil"
+          },
+          {
+            "value": "8",
+            "text": "Telugu"
+          }
+        ]
+      }
+    ],
+    "buttons": [],
+    "body_text_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:44 AM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKan",
+    "label": "Self Care",
+    "target": "https://hathway-connect.com/hathway3/Transaction/frmSelfcare.aspx"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway3/Master/mstLCOAdminPages.aspx",
+    "title": "HATHWAY",
+    "error_message": null,
+    "scroll_height": 900,
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "Session Time Left 09:58"
+        ],
+        "sample_rows": [
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login ",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTami"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nLCO Admin\n\n\n\t\nUser Rights Update\t\nUser Account Map"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "LCO Admin\n\n\n\t\nUser Rights Update\t\nUser Account Mapping\t\n\t\nEd"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "LCO Admin"
+        ],
+        "sample_rows": [
+          [
+            "User Rights Update\t\nUser Account Mapping\t\n\t\nEdit LCO Details"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 4,
+        "headers": [
+          "",
+          "User Rights Update",
+          "User Account Mapping",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "",
+            "",
+            "Edit LCO Details",
+            "Complaint Management"
+          ]
+        ]
+      }
+    ],
+    "selects": [
+      {
+        "id": "ddlLang",
+        "label": null,
+        "option_count": 9,
+        "sample_options": [
+          {
+            "value": "0",
+            "text": "English"
+          },
+          {
+            "value": "1",
+            "text": "Hindi"
+          },
+          {
+            "value": "2",
+            "text": "Gujarati"
+          },
+          {
+            "value": "3",
+            "text": "Bangla"
+          },
+          {
+            "value": "4",
+            "text": "Kannada"
+          },
+          {
+            "value": "5",
+            "text": "Malayalam"
+          },
+          {
+            "value": "6",
+            "text": "Marathi"
+          },
+          {
+            "value": "7",
+            "text": "Tamil"
+          },
+          {
+            "value": "8",
+            "text": "Telugu"
+          }
+        ]
+      }
+    ],
+    "buttons": [],
+    "body_text_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:44 AM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKan",
+    "label": "LCO Admin",
+    "target": "https://hathway-connect.com/hathway3/Master/mstLCOAdminPages.aspx"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway3/Master/mstHelpDeskPages.aspx",
+    "title": "HATHWAY",
+    "error_message": null,
+    "scroll_height": 900,
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "Session Time Left 09:58"
+        ],
+        "sample_rows": [
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login ",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTami"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nHelpdesk\n\n\n\nComplaint Registration\t\nComplaint Stat"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Helpdesk\n\n\n\nComplaint Registration\t\nComplaint Status\t\nCompla"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Helpdesk"
+        ],
+        "sample_rows": [
+          [
+            "Complaint Registration\t\nComplaint Status\t\nComplaint Summary\t"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "cols": 4,
+        "headers": [
+          "Complaint Registration",
+          "Complaint Status",
+          "Complaint Summary",
+          "Close Complaints"
+        ],
+        "sample_rows": []
+      }
+    ],
+    "selects": [
+      {
+        "id": "ddlLang",
+        "label": null,
+        "option_count": 9,
+        "sample_options": [
+          {
+            "value": "0",
+            "text": "English"
+          },
+          {
+            "value": "1",
+            "text": "Hindi"
+          },
+          {
+            "value": "2",
+            "text": "Gujarati"
+          },
+          {
+            "value": "3",
+            "text": "Bangla"
+          },
+          {
+            "value": "4",
+            "text": "Kannada"
+          },
+          {
+            "value": "5",
+            "text": "Malayalam"
+          },
+          {
+            "value": "6",
+            "text": "Marathi"
+          },
+          {
+            "value": "7",
+            "text": "Tamil"
+          },
+          {
+            "value": "8",
+            "text": "Telugu"
+          }
+        ]
+      }
+    ],
+    "buttons": [],
+    "body_text_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:44 AM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKan",
+    "label": "Help Desk",
+    "target": "https://hathway-connect.com/hathway3/Master/mstHelpDeskPages.aspx"
+  },
+  {
+    "url": "https://hathway-connect.com/hathway3/Transaction/TransNotificationPages.aspx",
+    "title": "HATHWAY",
+    "error_message": null,
+    "scroll_height": 900,
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "cols": 1,
+        "headers": [
+          "Session Time Left 09:58"
+        ],
+        "sample_rows": [
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login ",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTami"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 1,
+        "headers": [
+          ""
+        ],
+        "sample_rows": [
+          [],
+          [
+            "Home\n\t\n\n\t\nNotification"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "cols": 2,
+        "headers": [
+          "Home",
+          ""
+        ],
+        "sample_rows": [
+          [
+            "Notification"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "cols": 2,
+        "headers": [
+          "",
+          "Notification"
+        ],
+        "sample_rows": [
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "cols": 3,
+        "headers": [
+          "",
+          "",
+          ""
+        ],
+        "sample_rows": []
+      }
+    ],
+    "selects": [
+      {
+        "id": "ddlLang",
+        "label": null,
+        "option_count": 9,
+        "sample_options": [
+          {
+            "value": "0",
+            "text": "English"
+          },
+          {
+            "value": "1",
+            "text": "Hindi"
+          },
+          {
+            "value": "2",
+            "text": "Gujarati"
+          },
+          {
+            "value": "3",
+            "text": "Bangla"
+          },
+          {
+            "value": "4",
+            "text": "Kannada"
+          },
+          {
+            "value": "5",
+            "text": "Malayalam"
+          },
+          {
+            "value": "6",
+            "text": "Marathi"
+          },
+          {
+            "value": "7",
+            "text": "Tamil"
+          },
+          {
+            "value": "8",
+            "text": "Telugu"
+          }
+        ]
+      }
+    ],
+    "buttons": [],
+    "body_text_sample": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\u00a0\u00a0|\u00a0\u00a0\n\nSession Time Left 09:58\n\u00a0Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)\t\nChange Image\n\n\n\nActual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:44 AM\t\nChange Password \u00a0 |\u00a0 \u00a0 Signout\t\n\n\nEnglish\nHindi\nGujarati\nBangla\nKan",
+    "label": "Notifications",
+    "target": "https://hathway-connect.com/hathway3/Transaction/TransNotificationPages.aspx"
+  }
+]

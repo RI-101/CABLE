@@ -1,0 +1,709 @@
+{
+  "url": "https://hathway-connect.com/hathway7/Transaction/frmAssignPlan.aspx",
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "ImgNotification",
+      "name": "ctl00$ImgNotification",
+      "placeholder": null,
+      "value": null
+    },
+    {
+      "tag": "select",
+      "type": null,
+      "id": "ddlLang",
+      "name": "ctl00$ddlLang",
+      "placeholder": null,
+      "value": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdoSearchParamType_0",
+      "name": "ctl00$MasterBody$rdoSearchParamType",
+      "placeholder": null,
+      "value": "0"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdoSearchParamType_1",
+      "name": "ctl00$MasterBody$rdoSearchParamType",
+      "placeholder": null,
+      "value": "1"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdoSearchParamType_2",
+      "name": "ctl00$MasterBody$rdoSearchParamType",
+      "placeholder": null,
+      "value": "2"
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdoSearchParamType_3",
+      "name": "ctl00$MasterBody$rdoSearchParamType",
+      "placeholder": null,
+      "value": "3"
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "MasterBody_txtSearchParam",
+      "name": "ctl00$MasterBody$txtSearchParam",
+      "placeholder": null,
+      "value": "N70195466134"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnSearch",
+      "name": "ctl00$MasterBody$btnSearch",
+      "placeholder": null,
+      "value": "Search"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnDeact",
+      "name": "ctl00$MasterBody$btnDeact",
+      "placeholder": null,
+      "value": "Deactivate"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnTerminate",
+      "name": "ctl00$MasterBody$btnTerminate",
+      "placeholder": null,
+      "value": "Terminate"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_BtnRetract",
+      "name": "ctl00$MasterBody$BtnRetract",
+      "placeholder": null,
+      "value": "Retrack"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnFaulty",
+      "name": "ctl00$MasterBody$btnFaulty",
+      "placeholder": null,
+      "value": "SWAP STB/MAC"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnQuickpay",
+      "name": "ctl00$MasterBody$btnQuickpay",
+      "placeholder": null,
+      "value": "Quick Pay SMS Link"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnCustomerReceipt",
+      "name": "ctl00$MasterBody$btnCustomerReceipt",
+      "placeholder": null,
+      "value": "Customer Receipt"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnBulkCancel",
+      "name": "ctl00$MasterBody$btnBulkCancel",
+      "placeholder": null,
+      "value": "ALL Cancel"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_BtnPopAlign",
+      "name": "ctl00$MasterBody$BtnPopAlign",
+      "placeholder": null,
+      "value": "Align Date"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnQuickRecharge",
+      "name": "ctl00$MasterBody$btnQuickRecharge",
+      "placeholder": null,
+      "value": "Quick Recharge"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnOrderStatus",
+      "name": "ctl00$MasterBody$btnOrderStatus",
+      "placeholder": null,
+      "value": "Order Status"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnInProcess",
+      "name": "ctl00$MasterBody$btnInProcess",
+      "placeholder": null,
+      "value": "Transaction Status"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnlast5transaction",
+      "name": "ctl00$MasterBody$btnlast5transaction",
+      "placeholder": null,
+      "value": "Transaction History"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnBouquetIdRefr",
+      "name": "ctl00$MasterBody$btnBouquetIdRefr",
+      "placeholder": null,
+      "value": "Bouquet ID Refresh"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnAutoRenewal",
+      "name": "ctl00$MasterBody$btnAutoRenewal",
+      "placeholder": null,
+      "value": "Auto Renew"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnOpenAddPopup",
+      "name": "ctl00$MasterBody$btnOpenAddPopup",
+      "placeholder": null,
+      "value": "Add Plan"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnaddFOCPlan",
+      "name": "ctl00$MasterBody$btnaddFOCPlan",
+      "placeholder": null,
+      "value": "Special HD Pack"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_Challrenew",
+      "name": "ctl00$MasterBody$Challrenew",
+      "placeholder": null,
+      "value": "on"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_Grdhathwayspecial_cbAddonAutorenew_0",
+      "name": "ctl00$MasterBody$Grdhathwayspecial$ctl02$cbAddonAutorenew",
+      "placeholder": null,
+      "value": "on"
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_Grdhathwayspecial_cbAddonrenew_0",
+      "name": "ctl00$MasterBody$Grdhathwayspecial$ctl02$cbAddonrenew",
+      "placeholder": null,
+      "value": "on"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnReset",
+      "name": "ctl00$MasterBody$btnReset",
+      "placeholder": null,
+      "value": "Reset"
+    }
+  ],
+  "buttons": [
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "ImgNotification",
+      "text": ""
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnSearch",
+      "text": "Search"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnDeact",
+      "text": "Deactivate"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnTerminate",
+      "text": "Terminate"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_BtnRetract",
+      "text": "Retrack"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnFaulty",
+      "text": "SWAP STB/MAC"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnQuickpay",
+      "text": "Quick Pay SMS Link"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnCustomerReceipt",
+      "text": "Customer Receipt"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnBulkCancel",
+      "text": "ALL Cancel"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_BtnPopAlign",
+      "text": "Align Date"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnQuickRecharge",
+      "text": "Quick Recharge"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnOrderStatus",
+      "text": "Order Status"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnInProcess",
+      "text": "Transaction Status"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnlast5transaction",
+      "text": "Transaction History"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnBouquetIdRefr",
+      "text": "Bouquet ID Refresh"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnAutoRenewal",
+      "text": "Auto Renew"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnOpenAddPopup",
+      "text": "Add Plan"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnaddFOCPlan",
+      "text": "Special HD Pack"
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnReset",
+      "text": "Reset"
+    }
+  ],
+  "dropdowns": [
+    {
+      "id": "ddlLang",
+      "name": "ctl00$ddlLang",
+      "option_count": 9,
+      "options": [
+        {
+          "value": "0",
+          "text": "English"
+        },
+        {
+          "value": "1",
+          "text": "Hindi"
+        },
+        {
+          "value": "2",
+          "text": "Gujarati"
+        },
+        {
+          "value": "3",
+          "text": "Bangla"
+        },
+        {
+          "value": "4",
+          "text": "Kannada"
+        },
+        {
+          "value": "5",
+          "text": "Malayalam"
+        },
+        {
+          "value": "6",
+          "text": "Marathi"
+        },
+        {
+          "value": "7",
+          "text": "Tamil"
+        },
+        {
+          "value": "8",
+          "text": "Telugu"
+        }
+      ]
+    }
+  ],
+  "visible_panels": [
+    {
+      "id": "MasterBody_UpdatePanel1",
+      "class": "",
+      "heading": "Distributor Name:\tSRI MAHALAKSHMI CABLE NETWORK\tUser:\t1339024711\tAvailable Balan"
+    },
+    {
+      "id": "MasterBody_Panel4",
+      "class": "",
+      "heading": "Search By *\t"
+    },
+    {
+      "id": "MasterBody_pnlGridHolder",
+      "class": "",
+      "heading": "Plan Details :\t\u00a0   \u00a0\u00a0\u00a0  All Renewal"
+    }
+  ],
+  "labels": [
+    {
+      "tag": "span",
+      "id": "Label2",
+      "text": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "Session Time Left 09:59"
+    },
+    {
+      "tag": "span",
+      "id": "Label13",
+      "text": "Session Time Left 09:59"
+    },
+    {
+      "tag": "span",
+      "id": "SessionIdle",
+      "text": "09:59"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)"
+    },
+    {
+      "tag": "span",
+      "id": "lbWelcome",
+      "text": "Welcome"
+    },
+    {
+      "tag": "span",
+      "id": "LblLoggedInUser",
+      "text": "SRI MAHALAKSHMI CABLE NETWORK"
+    },
+    {
+      "tag": "span",
+      "id": "LblLoggedInUserName",
+      "text": "1339024711"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "Change Image"
+    },
+    {
+      "tag": "span",
+      "id": "Label3",
+      "text": "Actual Balance :"
+    },
+    {
+      "tag": "span",
+      "id": "lblBalance",
+      "text": "1720.63"
+    },
+    {
+      "tag": "span",
+      "id": "Label4",
+      "text": "/ Inventory Balance :"
+    },
+    {
+      "tag": "span",
+      "id": "Label1",
+      "text": "Last Login :"
+    },
+    {
+      "tag": "span",
+      "id": "lblLastLogin",
+      "text": "15-05-2026 09:22 PM"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "Change Password \u00a0 |\u00a0 \u00a0 Signout"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTamil\nTelugu"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "Home"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "Pack Management"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "Distributor Name:"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "SRI MAHALAKSHMI CABLE NETWORK"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_lblDistName",
+      "text": "SRI MAHALAKSHMI CABLE NETWORK"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "User:"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "1339024711"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_lbluser",
+      "text": "1339024711"
+    },
+    {
+      "tag": "td",
+      "id": "MasterBody_avbal",
+      "text": "Available Balance:"
+    },
+    {
+      "tag": "td",
+      "id": "MasterBody_lblavbal",
+      "text": "1720.63"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_lblAvailBal",
+      "text": "1720.63"
+    },
+    {
+      "tag": "td",
+      "id": "MasterBody_divCustHolder",
+      "text": "Search By *\t\nVC/Mac ID/VM/JVM\tAccount No\tRMN\tNAME"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "Search By *"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_Label20",
+      "text": "Search By"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "VC/Mac ID/VM/JVM\tAccount No\tRMN\tNAME"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "VC/Mac ID/VM/JVM"
+    },
+    {
+      "tag": "label",
+      "id": null,
+      "text": "VC/Mac ID/VM/JVM"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "Account No"
+    },
+    {
+      "tag": "label",
+      "id": null,
+      "text": "Account No"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "RMN"
+    },
+    {
+      "tag": "label",
+      "id": null,
+      "text": "RMN"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "NAME"
+    },
+    {
+      "tag": "label",
+      "id": null,
+      "text": "NAME"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "VC/Mac ID"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_Label21",
+      "text": "VC/Mac ID"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_lblVCID",
+      "text": "N70195466134"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_labelvc",
+      "text": "STB/Mac ID"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_lblStbNo",
+      "text": "T403094941479"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_lblSchemeName",
+      "text": "Scheme Name : H#KN STB Scheme @ Rs 100_1MFREE"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "Action Required"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_lblServiceStat",
+      "text": "Action Required"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_lblTotal_Cust_Price",
+      "text": "Rs. 193.32"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_lblTotal_LCO_Price",
+      "text": "Rs. 95.49"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "Plan Details :"
+    },
+    {
+      "tag": "b",
+      "id": null,
+      "text": "Plan Details :"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_lblPlanHeading",
+      "text": "Plan Details :"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "All Renewal"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_allrenewal",
+      "text": "All Renewal"
+    },
+    {
+      "tag": "td",
+      "id": null,
+      "text": "Hathway Bouquet"
+    },
+    {
+      "tag": "b",
+      "id": null,
+      "text": "Hathway Bouquet"
+    },
+    {
+      "tag": "span",
+      "id": "MasterBody_lblhathwayspecial",
+      "text": "Hathway Bouquet"
+    },
+    {
+      "tag": "th",
+      "id": null,
+      "text": "Plan Name"
+    },
+    {
+      "tag": "th",
+      "id": null,
+      "text": "Total"
+    },
+    {
+      "tag": "th",
+      "id": null,
+      "text": "MRP"
+    }
+  ]
+}

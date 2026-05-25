@@ -1,0 +1,1859 @@
+{
+  "reports_catalog": [
+    {
+      "name": "Customer Last Five Transactions",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_0",
+      "href": "../Reports/rptLastFive.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Bulk Transaction Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_20",
+      "href": "../Reports/rptBulkUpload.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Receipt Entry Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_1",
+      "href": "../Reports/rptAddPlanTopup.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Customer Auto Renewal",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_21",
+      "href": "../Reports/rptCustEcsDetails.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Transaction Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_2",
+      "href": "../Reports/rptAddPlanTransMSO.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Bulk Discount Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_22",
+      "href": "../Reports/rptBulkDiscountDet.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "LCO Party Ledger Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_3",
+      "href": "../Reports/rptPrePartyLedgerLCO.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Bulk Upload Process",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_23",
+      "href": "../Reports/rptBulkTransactionProc.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Global Search",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_4",
+      "href": "../Reports/GlobalSearch.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Bulk File Process Status",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_24",
+      "href": "../Reports/rptBulkFileProcess.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Available Balance Report(Lco wise)",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_5",
+      "href": "../Reports/rptLcowiseAwailBalDet.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Customer Master Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_25",
+      "href": "../Reports/rptObrmCustMast.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "User Details Report(Lco wise)",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_6",
+      "href": "../Reports/rptLcowiseUserdetails.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Notification Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_26",
+      "href": "../Reports/rptLcoWiseNotification.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Complaint Management",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_7",
+      "href": "../Reports/rptOAPComplaint.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "SMS Delivery Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_27",
+      "href": "../Reports/rptSmsDelivery.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Lco Payment Revoke Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_8",
+      "href": "../Reports/rptLCOPaymentRevoke.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Transaction Summary",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_28",
+      "href": "../Reports/rptLCOAllDetailsNew.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "User Details Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_9",
+      "href": "../Reports/rptUserdetailsMSOwiseDet.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Expired Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_29",
+      "href": "../Reports/rptExpired.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Service Status Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_10",
+      "href": "../Reports/rptserviceActDact.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Notification Sent Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_30",
+      "href": "../Reports/rptNotificationSent.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Top Up Required Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_11",
+      "href": "../Reports/rptExpiry_new.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "LCO Collection Details",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_31",
+      "href": "../Reports/rptsplcoprecolldetails.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Consolidated LCO Statement",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_12",
+      "href": "../Reports/RptConsolidatedStatement.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Customer Modification Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_32",
+      "href": "../Reports/rptCustomerModify.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "CUSTOMER MASTER SUMMARY REPORT",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_13",
+      "href": "../Reports/rptCustomerMasterSummaryReport.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Daily Plan Cancellation Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_33",
+      "href": "../Reports/rptcustcandetails.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Reprint POD",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_14",
+      "href": "../Reports/rptReprintPODReport.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Ecaf Report SP",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_34",
+      "href": "../Reports/rptEcafCustDetailssp.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "STB Top-up Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_15",
+      "href": "../Reports/STB_Top_UpReport.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Bulk ACT/DEACT Status",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_35",
+      "href": "../Reports/rptBulkACTDCTFileProcess.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Bulk Ecaf Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_16",
+      "href": "../Reports/rptBulkEcafReport.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Bulk ACT/DEACT Scheduler Status",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_36",
+      "href": "../Reports/rptbulkACD_DEACTSch.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "New Selfcare Transaction Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_17",
+      "href": "../Reports/rptAddPlanTransSelfMSO.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Bulk Scheduler Process Status",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_37",
+      "href": "../Reports/rptBulkActFileProcess.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Plan Expiry Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_18",
+      "href": "../Reports/rptExpiry.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "STB Wallet Party Ledger Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_38",
+      "href": "../Reports/rptINVPrePartyLedger.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "WinBack Scheme Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_19",
+      "href": "../Reports/WinbackScheme.aspx",
+      "onclick": ""
+    },
+    {
+      "name": "Inventory Bulk Warehouse Validation Report",
+      "tag": "a",
+      "id": "MasterBody_xDlstState_Hyperlink3_39",
+      "href": "../Reports/rptInvBulkwhrehousevalidation.aspx",
+      "onclick": ""
+    }
+  ],
+  "master_dashboard": {
+    "url": "https://hathway-connect.com/hathway4/Master/frmDashboard_hwc.aspx",
+    "title": "HATHWAY",
+    "visible_text": [
+      {
+        "tag": "span",
+        "id": "Label2",
+        "text": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)"
+      },
+      {
+        "tag": "td",
+        "id": null,
+        "text": "Session Time Left 09:58"
+      },
+      {
+        "tag": "span",
+        "id": "Label13",
+        "text": "Session Time Left 09:58"
+      },
+      {
+        "tag": "span",
+        "id": "SessionIdle",
+        "text": "09:58"
+      },
+      {
+        "tag": "td",
+        "id": null,
+        "text": "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)"
+      },
+      {
+        "tag": "span",
+        "id": "lbWelcome",
+        "text": "Welcome"
+      },
+      {
+        "tag": "span",
+        "id": "LblLoggedInUser",
+        "text": "SRI MAHALAKSHMI CABLE NETWORK"
+      },
+      {
+        "tag": "span",
+        "id": "LblLoggedInUserName",
+        "text": "1339024711"
+      },
+      {
+        "tag": "td",
+        "id": null,
+        "text": "Change Image"
+      },
+      {
+        "tag": "span",
+        "id": "Label3",
+        "text": "Actual Balance :"
+      },
+      {
+        "tag": "span",
+        "id": "lblBalance",
+        "text": "513.46"
+      },
+      {
+        "tag": "span",
+        "id": "Label4",
+        "text": "/ Inventory Balance :"
+      },
+      {
+        "tag": "span",
+        "id": "Label1",
+        "text": "Last Login :"
+      },
+      {
+        "tag": "span",
+        "id": "lblLastLogin",
+        "text": "15-05-2026 11:59 AM"
+      },
+      {
+        "tag": "td",
+        "id": null,
+        "text": "Change Password \u00a0 |\u00a0 \u00a0 Signout"
+      },
+      {
+        "tag": "td",
+        "id": null,
+        "text": "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTamil\nTelugu"
+      },
+      {
+        "tag": "td",
+        "id": null,
+        "text": "Home"
+      },
+      {
+        "tag": "td",
+        "id": null,
+        "text": "Dashboard"
+      },
+      {
+        "tag": "div",
+        "id": "MasterBody_Dashboard_header",
+        "text": "Base SummaryFinancial SummaryDashboard"
+      },
+      {
+        "tag": "span",
+        "id": "MasterBody_Dashboard_TabBaseSummary_tab",
+        "text": "Base Summary"
+      },
+      {
+        "tag": "span",
+        "id": null,
+        "text": "Base Summary"
+      },
+      {
+        "tag": "span",
+        "id": null,
+        "text": "Base Summary"
+      },
+      {
+        "tag": "span",
+        "id": "__tab_MasterBody_Dashboard_TabBaseSummary",
+        "text": "Base Summary"
+      },
+      {
+        "tag": "span",
+        "id": "MasterBody_Dashboard_TabFinancialSummary_tab",
+        "text": "Financial Summary"
+      },
+      {
+        "tag": "span",
+        "id": null,
+        "text": "Financial Summary"
+      },
+      {
+        "tag": "span",
+        "id": null,
+        "text": "Financial Summary"
+      },
+      {
+        "tag": "span",
+        "id": "__tab_MasterBody_Dashboard_TabFinancialSummary",
+        "text": "Financial Summary"
+      },
+      {
+        "tag": "span",
+        "id": "MasterBody_Dashboard_TabDashboard_tab",
+        "text": "Dashboard"
+      },
+      {
+        "tag": "span",
+        "id": null,
+        "text": "Dashboard"
+      },
+      {
+        "tag": "span",
+        "id": null,
+        "text": "Dashboard"
+      },
+      {
+        "tag": "span",
+        "id": "__tab_MasterBody_Dashboard_TabDashboard",
+        "text": "Dashboard"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "Last Refreshed : 15-05-2026 09:39:25 am"
+      },
+      {
+        "tag": "span",
+        "id": "MasterBody_Dashboard_TabDashboard_lblLastRefresh",
+        "text": "15-05-2026 09:39:25 am"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "Active :\n451"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "Active :\n451"
+      },
+      {
+        "tag": "span",
+        "id": null,
+        "text": "Active :"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "451"
+      },
+      {
+        "tag": "span",
+        "id": "MasterBody_Dashboard_TabDashboard_lblAct",
+        "text": "451"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "InActive :\n260"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "InActive :\n260"
+      },
+      {
+        "tag": "span",
+        "id": null,
+        "text": "InActive :"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "260"
+      },
+      {
+        "tag": "span",
+        "id": "MasterBody_Dashboard_TabDashboard_lblInact",
+        "text": "260"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "Total :\n711"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "Total :\n711"
+      },
+      {
+        "tag": "span",
+        "id": null,
+        "text": "Total :"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "711"
+      },
+      {
+        "tag": "span",
+        "id": "MasterBody_Dashboard_TabDashboard_lblTotal",
+        "text": "711"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "Free Inventories :\n5"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "Free Inventories :\n5"
+      },
+      {
+        "tag": "span",
+        "id": null,
+        "text": "Free Inventories :"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "Purge Inventories :\n0"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "Purge Inventories :\n0"
+      },
+      {
+        "tag": "span",
+        "id": null,
+        "text": "Purge Inventories :"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "VC Expiring in Next 7 days:\n116"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "VC Expiring in Next 7 days:\n116"
+      },
+      {
+        "tag": "span",
+        "id": null,
+        "text": "VC Expiring in Next 7 days:"
+      },
+      {
+        "tag": "div",
+        "id": null,
+        "text": "116"
+      },
+      {
+        "tag": "span",
+        "id": "MasterBody_Dashboard_TabDashboard_lblExpiring",
+        "text": "116"
+      }
+    ],
+    "tables": [
+      {
+        "id": null,
+        "rows": 6,
+        "content": [
+          [
+            "Session Time Left 09:58"
+          ],
+          [
+            "Welcome SRI MAHALAKSHMI CABLE NETWORK (1339024711)",
+            "Change Image"
+          ],
+          [
+            "Actual Balance : 513.46 / Inventory Balance : 0\n Last Login : 15-05-2026 11:59 A",
+            ""
+          ],
+          [
+            "Change Password \u00a0 |\u00a0 \u00a0 Signout",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "English\nHindi\nGujarati\nBangla\nKannada\nMalayalam\nMarathi\nTamil\nTelugu"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "content": [
+          [
+            ""
+          ],
+          [],
+          [
+            "Home\n\t\n\n\t\nDashboard\n\n\nBase SummaryFinancial SummaryDashboard\nLast Refreshed : 15"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "content": [
+          [
+            "Home",
+            ""
+          ],
+          [
+            "Dashboard\n\n\nBase SummaryFinancial SummaryDashboard\nLast Refreshed : 15-05-2026 0"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "content": [
+          [
+            "",
+            "Dashboard"
+          ],
+          [
+            "Base SummaryFinancial SummaryDashboard\nLast Refreshed : 15-05-2026 09:39:25 am\n\n"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            "Sub Base Summary"
+          ]
+        ]
+      },
+      {
+        "id": "MasterBody_Dashboard_TabBaseSummary_grdBaseSummary",
+        "rows": 9,
+        "content": [
+          [
+            "Status",
+            "Total"
+          ],
+          [
+            "Opening Base (Month Beginning)",
+            "451"
+          ],
+          [
+            "New Activations (MTD)",
+            "1"
+          ],
+          [
+            "Winback (from past inactive base)",
+            "7"
+          ],
+          [
+            "Expiry / Suspension / Termination",
+            "7"
+          ],
+          [
+            "Closing Balance",
+            "451"
+          ],
+          [
+            "Net Adds (Closing - Opening)",
+            "0"
+          ],
+          [
+            "Churn (Net Adds - Fresh Activations)",
+            "1"
+          ],
+          [
+            "Churn % (Churn / Opening Base)",
+            "0.22"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            "Renewal Summary"
+          ]
+        ]
+      },
+      {
+        "id": "MasterBody_Dashboard_TabBaseSummary_grdRenewalSummary",
+        "rows": 5,
+        "content": [
+          [
+            "Status",
+            "DPO Packs"
+          ],
+          [
+            "MTD Renewals Due",
+            "130"
+          ],
+          [
+            "MTD Renewals Done",
+            "124"
+          ],
+          [
+            "Renewal %",
+            "95.38"
+          ],
+          [
+            "Renewal on or Before Due Date %",
+            "93.08"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            "Base Split"
+          ]
+        ]
+      },
+      {
+        "id": "MasterBody_Dashboard_TabBaseSummary_grdBaseSplit",
+        "rows": 5,
+        "content": [
+          [
+            "Status",
+            "Total"
+          ],
+          [
+            "DPO Suggested Packs",
+            "441"
+          ],
+          [
+            "Only FTA / Mandate Packs",
+            "5"
+          ],
+          [
+            "FTA / Mandate + Addon / Ala Carte",
+            "5"
+          ],
+          [
+            "Total",
+            "451"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            "Inactive Base Summary"
+          ]
+        ]
+      },
+      {
+        "id": "MasterBody_Dashboard_TabBaseSummary_grdInactiveBaseSummary",
+        "rows": 6,
+        "content": [
+          [
+            "Status",
+            "Total"
+          ],
+          [
+            "Total Expired Base",
+            "260"
+          ],
+          [
+            "Inactive < 3 Days",
+            "2"
+          ],
+          [
+            "Inactive 4-10 Days",
+            "6"
+          ],
+          [
+            "Inactive 11-30 Days",
+            "4"
+          ],
+          [
+            "Inactive > 30 Days",
+            "248"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            "Expiry Summary"
+          ]
+        ]
+      },
+      {
+        "id": "MasterBody_Dashboard_TabFinancialSummary_tblexp",
+        "rows": 1,
+        "content": [
+          [
+            "Day",
+            "Count",
+            "LCO Price (Top up Required)"
+          ]
+        ]
+      },
+      {
+        "id": "MasterBody_Dashboard_TabFinancialSummary_grdExpirySummary",
+        "rows": 5,
+        "content": [
+          [
+            "End Date",
+            "Base Pack",
+            "BC Pack",
+            "Ala Carte",
+            "",
+            "Base Pack",
+            "BC Pack",
+            "Ala Carte"
+          ],
+          [
+            "15-MAY-26",
+            "11",
+            "0",
+            "9",
+            "",
+            "1615",
+            "0",
+            "77.83"
+          ],
+          [
+            "16-MAY-26",
+            "5",
+            "0",
+            "0",
+            "",
+            "695.50",
+            "0",
+            "0"
+          ],
+          [
+            "17-MAY-26",
+            "8",
+            "0",
+            "1",
+            "",
+            "1120",
+            "0",
+            "12.74"
+          ],
+          [
+            "18-MAY-26",
+            "5",
+            "0",
+            "0",
+            "",
+            "765",
+            "0",
+            "0"
+          ]
+        ]
+      },
+      {
+        "id": "MasterBody_Dashboard_TabFinancialSummary_tblSubExp",
+        "rows": 1,
+        "content": [
+          [
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            "Financials"
+          ]
+        ]
+      },
+      {
+        "id": "MasterBody_Dashboard_TabFinancialSummary_grdFinancials",
+        "rows": 22,
+        "content": [
+          [
+            "Particulars",
+            "FTD",
+            "MTD"
+          ],
+          [
+            "Total Portal Top-up (Rs)",
+            "",
+            ""
+          ],
+          [
+            "Cash",
+            "0",
+            "0"
+          ],
+          [
+            "Cheque",
+            "0",
+            "0"
+          ],
+          [
+            "Online",
+            "0",
+            "19700"
+          ],
+          [
+            "Easy Pay",
+            "0",
+            "0"
+          ],
+          [
+            "Cashback Amount",
+            "0",
+            "0"
+          ],
+          [
+            "",
+            "",
+            ""
+          ],
+          [
+            "Payment Revoke (Rs)",
+            "0",
+            "0"
+          ],
+          [
+            "",
+            "",
+            ""
+          ],
+          [
+            "Total Debit Note (Rs)",
+            "0",
+            "0"
+          ],
+          [
+            "Total Credit Note (Rs)",
+            "0",
+            "0"
+          ],
+          [
+            "",
+            "",
+            ""
+          ],
+          [
+            "Total Utilization (Rs)",
+            "",
+            ""
+          ],
+          [
+            "Activation",
+            "231.55",
+            "2663.59"
+          ],
+          [
+            "Renewal",
+            "305.72",
+            "17673.84"
+          ],
+          [
+            "Cancellation",
+            "0",
+            "108.49"
+          ],
+          [
+            "",
+            "",
+            ""
+          ],
+          [
+            "Total Transactions (Count)",
+            "",
+            ""
+          ],
+          [
+            "Activation",
+            "3",
+            "56"
+          ],
+          [
+            "Renewal",
+            "10",
+            "284"
+          ],
+          [
+            "Cancellation",
+            "0",
+            "4"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "content": [
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "content": [
+          [
+            "Message"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 9,
+        "content": [
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            "Device Details :"
+          ],
+          [
+            "STB Id :\u00a0\n                            \u00a0\u00a0\u00a0\n                            \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\n  "
+          ],
+          [
+            ""
+          ],
+          [
+            "Select Scheme :\u00a0\n                            HW_FY25_NWC_Freedish_Scheme_RD"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "content": [
+          [
+            "Message"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 3,
+        "content": [
+          [
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "content": [
+          [
+            "Confirm"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 3,
+        "content": [
+          [
+            "Are you sure you want to Rollback?"
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "content": [
+          [
+            "Change Password"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 5,
+        "content": [
+          [
+            "Current Password \n                                                              ",
+            ":",
+            ""
+          ],
+          [
+            "Password \n                                                                    *",
+            ":",
+            ""
+          ],
+          [
+            "Confirm Password \n                                                              ",
+            ":",
+            ""
+          ],
+          [
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 3,
+        "content": [
+          [
+            "MODEL INTERCONNECTION AGREEMENT BETWEEN MULTI SYSTEM OPERATOR AND LOCAL CABLE\n  "
+          ],
+          [
+            "I accept above Terms\n                                                           "
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 3,
+        "content": [
+          [
+            "Sl.\n                            \n                            \n                  ",
+            "Role",
+            "Responsibility of the MSO or the LCO as mutually agreed by the Parties",
+            "Remarks"
+          ],
+          [
+            "(1)",
+            "(2)",
+            "(3)",
+            "(4)"
+          ],
+          [
+            "1",
+            "Devising of Consumer Application Form, either in electronic format or print form",
+            "MSO",
+            "The Consumer Application Form provided by the LCO to its Subscribers in the Terr"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "content": [
+          [
+            "2",
+            "a. Provide information to consumers about the details of services at the time of",
+            "LCO",
+            "The LCO shall inform the scheme of STB to the subscribers which shall be devised"
+          ],
+          [
+            "3",
+            "Provisioning of broadcasting services to the consumer upon obtaining duly filled",
+            "LCO",
+            "The LCO shall update the information in the Hathway connect portal in each case\n"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            "4",
+            "Assigning a unique identification number (UIN) to every subscriber and communica",
+            "MSO",
+            "The UIN shall be generated from the SMS."
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 7,
+        "content": [
+          [
+            "5",
+            "Activation of broadcasting services to the subscribers",
+            "LCO",
+            "Activation shall be done only after the details of Consumer Application Form hav"
+          ],
+          [
+            "6",
+            "Activation of requested channel(s) or bouquet(s) available on the platform, upon",
+            "LCO",
+            "Through LCO Portal(subject to availability balance in the LCO wallet)."
+          ],
+          [
+            "7",
+            "Deactivation of requested channel(s) bouquet(s) from the subscription package of",
+            "LCO",
+            "Through LCO Portal."
+          ],
+          [
+            "8",
+            "Temporary suspension of the broadcasting services of a subscriber upon receiving",
+            "LCO",
+            ""
+          ],
+          [
+            "9",
+            "Restoration of services of a subscriber, upon request from the subscriber as per",
+            "LCO",
+            ""
+          ],
+          [
+            "10",
+            "Relocation of connection of a subscriber from one location to another location,\n",
+            "LCO",
+            ""
+          ],
+          [
+            "11",
+            "Providing notice to the subscribers regarding interruption of signals for preven",
+            "LCO",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 9,
+        "content": [
+          [
+            "12",
+            "Disconnection of broadcasting services to a subscriber upon request from the sub",
+            "LCO",
+            ""
+          ],
+          [
+            "13",
+            "Offering broadcasting services to the subscribers either on pre-paid basis or pa",
+            "MSO",
+            ""
+          ],
+          [
+            "14",
+            "Changing payment mechanism from pre-paid to post-paid or vice-versa, as the case",
+            "MSO",
+            ""
+          ],
+          [
+            "15",
+            "Generation of and enabling the LCO to access the billing form and particulars pa",
+            "MSO",
+            "LCO to comply with Clauses 8.5 and 9.13"
+          ],
+          [
+            "16",
+            "Issuance and delivery of bills to subscribers as per the QoS regulations",
+            "LCO",
+            ""
+          ],
+          [
+            "17",
+            "Issuance and delivery of receipts to subscribers for manual payments made by the",
+            "LCO",
+            ""
+          ],
+          [
+            "18",
+            "Acknowledging pre-paid payments to the subscriber and updating the subscriber ma",
+            "LCO",
+            ""
+          ],
+          [
+            "19",
+            "Providing set top boxes to the subscribers conforming to the standards prescribe",
+            "LCO/MSO",
+            "Subject to the terms and conditions of the scheme under which MSO offers STB to\n"
+          ],
+          [
+            "20",
+            "Offering different schemes for the STB as per the QoS regulations",
+            "MSO",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 7,
+        "content": [
+          [
+            "21",
+            "Offering annual maintenance scheme for the Customer Premises Equipment provided\n",
+            "MSO",
+            "Subject to the terms and conditions of the scheme under which MSO offers STB to\n"
+          ],
+          [
+            "22",
+            "Repairing of a malfunctioning set top box as per the QoS regulations",
+            "MSO",
+            "Subject to the terms and conditions of the scheme under which MSO offers STB to\n"
+          ],
+          [
+            "23",
+            "Publicizing toll-free consumer care number and address of the web based complain",
+            "MSO",
+            "LCO shall, at its sole costs and expenses, ensure prompt redressal of all subscr"
+          ],
+          [
+            "24",
+            "Providing copies of Manual of Practice (MoP) to subscribers as specified in QoS\n",
+            "MSO",
+            "The MSO shall finalize the contents of MOP. Copies of such MoP shall be shared w"
+          ],
+          [
+            "25",
+            "Payment of taxes to the Government",
+            "MSO and LCO, as applicable",
+            "The parties shall be responsible for payment of taxes for their respective billi"
+          ],
+          [
+            "26",
+            "Payment of GST and Entertainment Tax under \u201cGST Laws\u201d and \u201cEntertainment Tax Law",
+            "LCO",
+            "The MSO will be responsible for payment of GST on services provided by the MSO t"
+          ],
+          [
+            "27",
+            "Procurement of STBs from subscriber after deactivation (subject to CPE scheme op",
+            "LCO",
+            "LCO to act as custodian of STBs owned by MSO, take delivery of STBs against paym"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 3,
+        "content": [
+          [
+            "LCO Name : Date of Acceptance : \n\n\nLCO Address : \n\n\nReference: Model Interconnec"
+          ],
+          [
+            "I accept above Terms\n                                                           "
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 16,
+        "content": [
+          [
+            ""
+          ],
+          [
+            "LCO Name :",
+            "Date of Acceptance :"
+          ],
+          [
+            "LCO Address :"
+          ],
+          [
+            "Reference: Model Interconnect Agreement (MIA)"
+          ],
+          [
+            "Dear Mr ,"
+          ],
+          [
+            "Subject: Extension and revalidation of the aforementioned MIA agreement"
+          ],
+          [
+            "We appreciate our long association and at the very onset place our heartfelt tha"
+          ],
+          [
+            "This has reference to the Model Interconnect Agreement (MIA) entered between the"
+          ],
+          [
+            "i.\tThat, with effect from  15th July, 2018, instead of revenue sharing arrangeme"
+          ],
+          [
+            "ii.\tThat, subject to the contentions and averments stated above there shall be n"
+          ],
+          [
+            "iii.\tThis rate is subject to change/modifications in future in accordance to Mar"
+          ],
+          [
+            "iv.\tThat, the above contentions and averment shall come into  effect upon your e"
+          ],
+          [
+            "Thanking You,Your faithfully,For M/s. Hathway Digital Private Limited"
+          ],
+          [
+            "Authorized Signatory"
+          ],
+          [
+            "Agreed & Accepted by me:\nFor ,  \n,"
+          ],
+          [
+            "Hathway Digital Private Limited\n CIN : U92130MN2007PTC290016 \n(f.k/a/ Hathway Da"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "content": [
+          [
+            "Thank you for electronically signing up the MIA agreement. Please go to Legal se"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "tblEditLCOHeader",
+        "rows": 2,
+        "content": [
+          [
+            "Update Details"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "tblEditLCO",
+        "rows": 7,
+        "content": [
+          [
+            "(*) Mandatory Fields"
+          ],
+          [
+            "Contact Person\n                                                                 ",
+            ""
+          ],
+          [
+            "Contact Number\n                                                                 ",
+            ""
+          ],
+          [
+            "Email ID\n                                                                       ",
+            ""
+          ],
+          [
+            "Postal Licence Number\n                                                          ",
+            ""
+          ],
+          [
+            "Postal Licence Expiry Date\n                                                     ",
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "tblEditLCOHeaderNew",
+        "rows": 2,
+        "content": [
+          [
+            "Add Communication Address"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "tblEditLCONew",
+        "rows": 10,
+        "content": [
+          [
+            "(*) Mandatory Fields"
+          ],
+          [
+            "Contact Person\n                                                                 ",
+            ""
+          ],
+          [
+            "Contact Number\n                                                                 ",
+            ""
+          ],
+          [
+            "Pin Code\n                                                                       ",
+            ""
+          ],
+          [
+            "District/City\n                                                                  ",
+            ""
+          ],
+          [
+            "Taluka\n                                                                         ",
+            ""
+          ],
+          [
+            "Village\n                                                                        ",
+            ""
+          ],
+          [
+            "Area & Street Name\n                                                             ",
+            ""
+          ],
+          [
+            "House/Block number\n                                                             ",
+            ""
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "tblEditLCOHeader1",
+        "rows": 2,
+        "content": [
+          [
+            "Data Prevention Act Popup"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "content": [
+          [
+            "1",
+            "I, the undersigned, agree that I have been sufficiently informed in advance by t"
+          ],
+          [
+            "2",
+            "I understand and consent that, my Personal Data that will be sought and provided"
+          ],
+          [
+            "3",
+            "I, hereby declare that all the information have been voluntarily furnished by me"
+          ],
+          [
+            "4",
+            "I, further confirm that the purpose of collecting my Personal Data has been duly"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "Table70",
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "Table1",
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "Table2",
+        "rows": 3,
+        "content": [
+          [
+            "",
+            "OTP"
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            "Resend OTP"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "Table6",
+        "rows": 3,
+        "content": [
+          [
+            "",
+            "OTP"
+          ],
+          [
+            "",
+            ""
+          ],
+          [
+            "",
+            "Resend OTP"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "content": [
+          [
+            "Message"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 2,
+        "content": [
+          [
+            "Are you sure you want to clear?"
+          ],
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "Table3",
+        "rows": 1,
+        "content": [
+          [
+            "RMN validation of this Network is pending"
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "tblRefresh",
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": "tblSession",
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 1,
+        "content": [
+          [
+            ""
+          ]
+        ]
+      },
+      {
+        "id": null,
+        "rows": 4,
+        "content": [
+          [
+            "Session Expiring!"
+          ],
+          [
+            ""
+          ],
+          [
+            "Your Portal Session is going to Expire in\u00a058\u00a0seconds.\n                          "
+          ],
+          [
+            ""
+          ]
+        ]
+      }
+    ]
+  },
+  "customer_master_report": {
+    "error": "link not found"
+  }
+}

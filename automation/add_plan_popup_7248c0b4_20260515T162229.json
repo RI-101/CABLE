@@ -1,0 +1,1263 @@
+{
+  "url": "https://hathway-connect.com/hathway8/Transaction/frmAssignPlan.aspx",
+  "inputs": [
+    {
+      "tag": "input",
+      "type": "image",
+      "id": "ImgNotification",
+      "name": "ctl00$ImgNotification",
+      "placeholder": null
+    },
+    {
+      "tag": "select",
+      "type": null,
+      "id": "ddlLang",
+      "name": "ctl00$ddlLang",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdoSearchParamType_0",
+      "name": "ctl00$MasterBody$rdoSearchParamType",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdoSearchParamType_1",
+      "name": "ctl00$MasterBody$rdoSearchParamType",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdoSearchParamType_2",
+      "name": "ctl00$MasterBody$rdoSearchParamType",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdoSearchParamType_3",
+      "name": "ctl00$MasterBody$rdoSearchParamType",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": "MasterBody_txtSearchParam",
+      "name": "ctl00$MasterBody$txtSearchParam",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnSearch",
+      "name": "ctl00$MasterBody$btnSearch",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnDeact",
+      "name": "ctl00$MasterBody$btnDeact",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnTerminate",
+      "name": "ctl00$MasterBody$btnTerminate",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_BtnRetract",
+      "name": "ctl00$MasterBody$BtnRetract",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnFaulty",
+      "name": "ctl00$MasterBody$btnFaulty",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnQuickpay",
+      "name": "ctl00$MasterBody$btnQuickpay",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnCustomerReceipt",
+      "name": "ctl00$MasterBody$btnCustomerReceipt",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnBulkCancel",
+      "name": "ctl00$MasterBody$btnBulkCancel",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_BtnPopAlign",
+      "name": "ctl00$MasterBody$BtnPopAlign",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnQuickRecharge",
+      "name": "ctl00$MasterBody$btnQuickRecharge",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnOrderStatus",
+      "name": "ctl00$MasterBody$btnOrderStatus",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnInProcess",
+      "name": "ctl00$MasterBody$btnInProcess",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnlast5transaction",
+      "name": "ctl00$MasterBody$btnlast5transaction",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnBouquetIdRefr",
+      "name": "ctl00$MasterBody$btnBouquetIdRefr",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnAutoRenewal",
+      "name": "ctl00$MasterBody$btnAutoRenewal",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnOpenAddPopup",
+      "name": "ctl00$MasterBody$btnOpenAddPopup",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnaddFOCPlan",
+      "name": "ctl00$MasterBody$btnaddFOCPlan",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_Challrenew",
+      "name": "ctl00$MasterBody$Challrenew",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_Grdhathwayspecial_cbAddonAutorenew_0",
+      "name": "ctl00$MasterBody$Grdhathwayspecial$ctl02$cbAddonAutorenew",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_Grdhathwayspecial_cbAddonrenew_0",
+      "name": "ctl00$MasterBody$Grdhathwayspecial$ctl02$cbAddonrenew",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnReset",
+      "name": "ctl00$MasterBody$btnReset",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdbplanpayterm_0",
+      "name": "ctl00$MasterBody$rdbplanpayterm",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdbplanpayterm_1",
+      "name": "ctl00$MasterBody$rdbplanpayterm",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdbplanpayterm_2",
+      "name": "ctl00$MasterBody$rdbplanpayterm",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_rdbplanpayterm_3",
+      "name": "ctl00$MasterBody$rdbplanpayterm",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_radPlanBasic",
+      "name": "ctl00$MasterBody$RadPlanType",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_radhwayspecial",
+      "name": "ctl00$MasterBody$RadPlanType",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_radPlanAD",
+      "name": "ctl00$MasterBody$RadPlanType",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_radPlanAL",
+      "name": "ctl00$MasterBody$RadPlanType",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "radio",
+      "id": "MasterBody_radPlanAll",
+      "name": "ctl00$MasterBody$RadPlanType",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "text",
+      "id": null,
+      "name": "txtTerm",
+      "placeholder": null
+    },
+    {
+      "tag": "select",
+      "type": null,
+      "id": "MasterBody_ddlBC",
+      "name": "ctl00$MasterBody$ddlBC",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnsearchfilter2",
+      "name": "ctl00$MasterBody$btnsearchfilter2",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_0",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl02$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_1",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl03$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_2",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl04$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_3",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl05$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_4",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl06$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_5",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl07$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_6",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl08$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_7",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl09$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_8",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl10$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_9",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl11$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_10",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl12$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_11",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl13$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_12",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl14$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_13",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl15$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_14",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl16$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_15",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl17$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_16",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl18$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_17",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl19$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_18",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl20$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_19",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl21$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_20",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl22$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_21",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl23$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_22",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl24$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_23",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl25$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_24",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl26$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_25",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl27$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_26",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl28$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_27",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl29$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_28",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl30$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_29",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl31$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_30",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl32$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_31",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl33$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_32",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl34$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_33",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl35$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_34",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl36$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_35",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl37$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_36",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl38$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_37",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl39$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_38",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl40$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_39",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl41$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_40",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl42$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_41",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl43$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_42",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl44$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_43",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl45$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_44",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl46$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_45",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl47$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_46",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl48$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_47",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl49$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_48",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl50$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_49",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl51$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_50",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl52$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_51",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl53$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_52",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl54$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_53",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl55$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_54",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl56$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_55",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl57$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_56",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl58$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_57",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl59$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_58",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl60$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_59",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl61$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_60",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl62$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_61",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl63$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_62",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl64$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_63",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl65$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_64",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl66$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_65",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl67$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_66",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl68$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_67",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl69$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_68",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl70$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_69",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl71$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_70",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl72$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_71",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl73$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_72",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl74$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_73",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl75$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_74",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl76$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_75",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl77$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_76",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl78$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_77",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl79$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_78",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl80$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_79",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl81$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_80",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl82$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_81",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl83$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_82",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl84$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_83",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl85$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_84",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl86$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_85",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl87$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_86",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl88$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_87",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl89$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_88",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl90$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "checkbox",
+      "id": "MasterBody_grdPlanChan_ChkPlanAdd_89",
+      "name": "ctl00$MasterBody$grdPlanChan$ctl91$ChkPlanAdd",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "submit",
+      "id": "MasterBody_btnAddPlan",
+      "name": "ctl00$MasterBody$btnAddPlan",
+      "placeholder": null
+    },
+    {
+      "tag": "input",
+      "type": "button",
+      "id": null,
+      "name": null,
+      "placeholder": null
+    }
+  ],
+  "buttons": [
+    {
+      "type": "image",
+      "id": "ImgNotification",
+      "text": ""
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnSearch",
+      "text": "Search"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnDeact",
+      "text": "Deactivate"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnTerminate",
+      "text": "Terminate"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_BtnRetract",
+      "text": "Retrack"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnFaulty",
+      "text": "SWAP STB/MAC"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnQuickpay",
+      "text": "Quick Pay SMS Link"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnCustomerReceipt",
+      "text": "Customer Receipt"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnBulkCancel",
+      "text": "ALL Cancel"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_BtnPopAlign",
+      "text": "Align Date"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnQuickRecharge",
+      "text": "Quick Recharge"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnOrderStatus",
+      "text": "Order Status"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnInProcess",
+      "text": "Transaction Status"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnlast5transaction",
+      "text": "Transaction History"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnBouquetIdRefr",
+      "text": "Bouquet ID Refresh"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnAutoRenewal",
+      "text": "Auto Renew"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnOpenAddPopup",
+      "text": "Add Plan"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnaddFOCPlan",
+      "text": "Special HD Pack"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnReset",
+      "text": "Reset"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnsearchfilter2",
+      "text": "Search"
+    },
+    {
+      "type": "submit",
+      "id": "MasterBody_btnAddPlan",
+      "text": "Add"
+    },
+    {
+      "type": "button",
+      "id": null,
+      "text": "Cancel"
+    }
+  ],
+  "dropdowns": [
+    {
+      "id": "ddlLang",
+      "option_count": 9,
+      "options": [
+        {
+          "value": "0",
+          "text": "English"
+        },
+        {
+          "value": "1",
+          "text": "Hindi"
+        },
+        {
+          "value": "2",
+          "text": "Gujarati"
+        },
+        {
+          "value": "3",
+          "text": "Bangla"
+        },
+        {
+          "value": "4",
+          "text": "Kannada"
+        },
+        {
+          "value": "5",
+          "text": "Malayalam"
+        },
+        {
+          "value": "6",
+          "text": "Marathi"
+        },
+        {
+          "value": "7",
+          "text": "Tamil"
+        },
+        {
+          "value": "8",
+          "text": "Telugu"
+        }
+      ]
+    },
+    {
+      "id": "MasterBody_ddlBC",
+      "option_count": 15,
+      "options": [
+        {
+          "value": "0",
+          "text": "All"
+        },
+        {
+          "value": "ZEE",
+          "text": "ZEE"
+        },
+        {
+          "value": "TVTN",
+          "text": "TVTN"
+        },
+        {
+          "value": "MEGA",
+          "text": "MEGA"
+        },
+        {
+          "value": "STAR",
+          "text": "STAR"
+        },
+        {
+          "value": "JAYA",
+          "text": "JAYA"
+        },
+        {
+          "value": "SUN",
+          "text": "SUN"
+        },
+        {
+          "value": "SONY",
+          "text": "SONY"
+        },
+        {
+          "value": "NDTV",
+          "text": "NDTV"
+        },
+        {
+          "value": "HATHWAY",
+          "text": "HATHWAY"
+        },
+        {
+          "value": "ZEEL",
+          "text": "ZEEL"
+        },
+        {
+          "value": "BBC",
+          "text": "BBC"
+        },
+        {
+          "value": "DISCOVERY",
+          "text": "DISCOVERY"
+        },
+        {
+          "value": "ETPL",
+          "text": "ETPL"
+        },
+        {
+          "value": "ZMCL",
+          "text": "ZMCL"
+        }
+      ]
+    }
+  ],
+  "panels_with_addplan_keywords": [
+    {
+      "id": "MasterBody_UpdatePanel1",
+      "heading": "Distributor Name:\tSRI MAHALAKSHMI CABLE NETWORK\tUser:\t1339024711\tAvailable Balance:\t1720.63\nSearch By *\t\nVC/Mac ID/VM/JV"
+    },
+    {
+      "id": "MasterBody_pnlGridHolder",
+      "heading": "Plan Details :\t\u00a0   \u00a0\u00a0\u00a0  All Renewal\n\n\n\n\n\nHathway Bouquet\n\nPlan Name\tSD\tHD\tTotal\tMRP\tBC Share\tLCO Price\tValid Upto\tAuto R"
+    },
+    {
+      "id": "MasterBody_UpdatePanel7",
+      "heading": "Add New Plan\n\nPlan Payterm\t:\t\n30 Days\t90 Days\t180 Days\t360 Days\n\nType\t:\tBasic Hathway Bouquet Broadcaster Bouquet A-La-C"
+    },
+    {
+      "id": "MasterBody_pnladdplan",
+      "heading": "Add New Plan\n\nPlan Payterm\t:\t\n30 Days\t90 Days\t180 Days\t360 Days\n\nType\t:\tBasic Hathway Bouquet Broadcaster Bouquet A-La-C"
+    },
+    {
+      "id": "MasterBody_pnlnewlangrd",
+      "heading": "Plan Name\tMRP\tLCO Price\tBC Price\tSD Count\tHD Count\tSelect\nBBC INDIA BOUQUET 30d\t3.54\t3.19\t2.83\t2\t0\t\nDISNEY KIDS PACK 30d"
+    }
+  ],
+  "tables_in_popup": [
+    {
+      "id": null,
+      "rows": 4,
+      "cols": 1,
+      "headers": [
+        ""
+      ],
+      "sample": [
+        [],
+        [
+          "Home\n\t\n\n\t\nPack Management\n\n\nDistributor Name:\tSRI "
+        ],
+        [
+          ""
+        ]
+      ]
+    },
+    {
+      "id": null,
+      "rows": 2,
+      "cols": 2,
+      "headers": [
+        "Home",
+        ""
+      ],
+      "sample": [
+        [
+          "Pack Management\n\n\nDistributor Name:\tSRI MAHALAKSHM"
+        ]
+      ]
+    },
+    {
+      "id": null,
+      "rows": 4,
+      "cols": 2,
+      "headers": [
+        "",
+        "Pack Management"
+      ],
+      "sample": [
+        [
+          "Distributor Name:\tSRI MAHALAKSHMI CABLE NETWORK\tUs"
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ]
+    },
+    {
+      "id": "MasterBody_tbl",
+      "rows": 2,
+      "cols": 3,
+      "headers": [
+        "VC/Mac ID",
+        ":",
+        "N70195466134 \u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0 ST"
+      ],
+      "sample": [
+        [
+          "Action Required",
+          ":",
+          "Manage Expired Plans \u00a0\u00a0  \u00a0\u00a0  \u00a0\u00a0  \u00a0\u00a0  \u00a0\u00a0  \u00a0\u00a0 \u00a0\u00a0  \u00a0\u00a0"
+        ]
+      ]
+    },
+    {
+      "id": null,
+      "rows": 14,
+      "cols": 2,
+      "headers": [
+        "Plan Details :",
+        "All Renewal"
+      ],
+      "sample": [
+        [
+          ""
+        ],
+        [
+          ""
+        ],
+        [
+          ""
+        ]
+      ]
+    }
+  ]
+}

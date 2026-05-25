@@ -1,0 +1,678 @@
+{
+  "network_id": "7248c0b4-be6d-4222-83c4-e715282cb738",
+  "network_name": "Sri Mahalakshmi Cable Network",
+  "pages": [
+    {
+      "url": "https://partners.hathway-connect.com/Login.aspx",
+      "title": "",
+      "links": [
+        {
+          "text": "",
+          "href": "https://go.ey.com/4iaNyd2",
+          "id": null,
+          "onclick": false
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "javascript:__doPostBack('lnkPolicy','')",
+          "id": "lnkPolicy",
+          "onclick": true
+        },
+        {
+          "text": "UPDATE GSTN",
+          "href": "Master/frmgstn.aspx",
+          "id": "btnReject",
+          "onclick": false
+        }
+      ],
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__EVENTTARGET",
+          "name": "__EVENTTARGET",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__EVENTARGUMENT",
+          "name": "__EVENTARGUMENT",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__VIEWSTATE",
+          "name": "__VIEWSTATE",
+          "placeholder": null,
+          "value": "KutF5UJWUmrtIxFKypIBfmcgacha1PE6hrbSbryArxpy5t2sAh1znF1u5thEIvHPeAJWJnoyxs8OCUjZBLxiHFvebyVEeUGRNk0LT/py7Zlo+V2Xe9F8V8O0zc3wJN5rt0y2b7UvEIo37BJf/sPMB+YSqKe7/Y5VMCsn/pwl3iyO1Ge6hSFAzSFFVwzDtB/WNPGFNOv5a5lisBQE8OT1Y0NypdCiLX/HHzBS0dQFRaF4RzTJMtsUrDb3/HxjEOPEvFnpR0oBo19M8q2FtB7bF0rMeAA0HN8LVf0Soy2PnUKbFP+1vCj3HiIT1kwUzO8uSCvf8cOzTHgG4bpXc1s2UUQL/vZh9f0BCLGCQ/h28GAXffd8PZzz12hxstPWhSJfjJIw26gQHPhRpyuQQdjUHC4n1Ts341RQT1H0JLovm1ClkhvtXsluCDC31COuCMQ2WykNin/C47dREdmIi08JezHFpssww7mAKoXHYr6cVh3W9VpK/ff2x9Uwu6smBaKL6r7A1zflmAuWmmWg51RtWDnwhz9qsoG2ZSNRiRJPjTE="
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__VIEWSTATEGENERATOR",
+          "name": "__VIEWSTATEGENERATOR",
+          "placeholder": null,
+          "value": "C2EE9ABB"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__VIEWSTATEENCRYPTED",
+          "name": "__VIEWSTATEENCRYPTED",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "id": "txtUsername",
+          "name": "txtUsername",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "image",
+          "id": "ibtLogIn",
+          "name": "ibtLogIn",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnWebUrl",
+          "name": "hdnWebUrl",
+          "placeholder": null,
+          "value": "https://partners.hathway-connect.com:443/RandStrGenerator.asmx/GenerateRandStr"
+        },
+        {
+          "tag": "input",
+          "type": "image",
+          "id": "lnkforgot",
+          "name": "lnkforgot",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "password",
+          "id": "txtPassword",
+          "name": "txtPassword",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "image",
+          "id": "imgcatcharefresh",
+          "name": "imgcatcharefresh",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "id": "txtcaptcha",
+          "name": "txtcaptcha",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "id": "txtname",
+          "name": "txtname",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "textarea",
+          "type": null,
+          "id": "g-recaptcha-response",
+          "name": "g-recaptcha-response",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "submit",
+          "id": "btnreset",
+          "name": "btnreset",
+          "placeholder": null,
+          "value": "Reset"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnpop",
+          "name": "hdnpop",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "id": "txtOtp",
+          "name": "txtOtp",
+          "placeholder": "Enter OTP Number",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "submit",
+          "id": "btnOtpOk",
+          "name": "btnOtpOk",
+          "placeholder": null,
+          "value": "OK"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnPop2",
+          "name": "hdnPop2",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "submit",
+          "id": "btnGSTSet",
+          "name": "btnGSTSet",
+          "placeholder": null,
+          "value": "I AGREE"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnPolicy",
+          "name": "hdnPolicy",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnMsgBox",
+          "name": "hdnMsgBox",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "button",
+          "id": "Button3",
+          "name": "Button3",
+          "placeholder": null,
+          "value": "Cancel"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnCaptcha",
+          "name": "hdnCaptcha",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "button",
+          "id": null,
+          "name": null,
+          "placeholder": null,
+          "value": "Close"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnSession",
+          "name": "hdnSession",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnUsername",
+          "name": "hdnUsername",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnPassword",
+          "name": "hdnPassword",
+          "placeholder": null,
+          "value": ""
+        }
+      ],
+      "buttons": [
+        {
+          "tag": "input",
+          "type": "submit",
+          "id": "btnreset",
+          "name": "btnreset",
+          "text": "Reset"
+        },
+        {
+          "tag": "input",
+          "type": "submit",
+          "id": "btnOtpOk",
+          "name": "btnOtpOk",
+          "text": "OK"
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "id": "lnkResendOtp1",
+          "name": null,
+          "text": "Resend"
+        },
+        {
+          "tag": "input",
+          "type": "submit",
+          "id": "btnGSTSet",
+          "name": "btnGSTSet",
+          "text": "I AGREE"
+        },
+        {
+          "tag": "input",
+          "type": "button",
+          "id": "Button3",
+          "name": "Button3",
+          "text": "Cancel"
+        },
+        {
+          "tag": "input",
+          "type": "button",
+          "id": null,
+          "name": null,
+          "text": "Close"
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "id": "btnSession",
+          "name": null,
+          "text": "YES"
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "id": "btnNo",
+          "name": null,
+          "text": "NO"
+        }
+      ],
+      "forms": [
+        {
+          "id": "form1",
+          "action": "./Login.aspx",
+          "method": "post",
+          "input_count": 28
+        }
+      ]
+    },
+    {
+      "url": "https://partners.hathway-connect.com/Login.aspx",
+      "title": "",
+      "links": [
+        {
+          "text": "",
+          "href": "https://go.ey.com/4iaNyd2",
+          "id": null,
+          "onclick": false
+        },
+        {
+          "text": "Privacy Policy",
+          "href": "javascript:__doPostBack('lnkPolicy','')",
+          "id": "lnkPolicy",
+          "onclick": true
+        },
+        {
+          "text": "UPDATE GSTN",
+          "href": "Master/frmgstn.aspx",
+          "id": "btnReject",
+          "onclick": false
+        }
+      ],
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__EVENTTARGET",
+          "name": "__EVENTTARGET",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__EVENTARGUMENT",
+          "name": "__EVENTARGUMENT",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__VIEWSTATE",
+          "name": "__VIEWSTATE",
+          "placeholder": null,
+          "value": "jSgw0sqY8jV0yBBdZ0zanG7FQhPqGWN1fKOZl6sgkUtq+eeeEa3ehiNRgIbYdschHv33zwpF5WWxHIA9XmNQDC25/DAizKXUj22LXu7B+Y70M1Wyn1agaiUEUh0wwj0jrXQF8dr20s4MYINPcuXv8AnZ2g4jL6IkhNUv5fDoebdHwUiDjbqoXjMMBH0b0TffY3Wxn8BU257XpCAYS+bVqjVkaQ1y5QRcpNwIwKrlZwqSdZecS9IIueft766Z63TuRbuMjmfZQe9j/fBNvYIvBwKCqtfN21abe+GJzk8LzunYI/aBey+L5omUw7SKAlfNBO7XouT3p4Rhem2LOfQ8SqmXnuaLII5IJdloCigEp99+atHeYDYcz5MvLpX0vGtRKPs/Qi2XRC8FnMQQP8MZ91qV7emb7hHYxzCwaZD1FXy6yWP6dMJ9UYp8KSrptH9jfYHshcV3BhiaikZtTI+/ssnZfxx6rWOyf+n5vn8e6wlNlV61VtdFUGCtDZaixUfeCOpczTAr4svxnYDrZwAajFedN/VVJwuVmEPucrODYfA="
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__VIEWSTATEGENERATOR",
+          "name": "__VIEWSTATEGENERATOR",
+          "placeholder": null,
+          "value": "C2EE9ABB"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__VIEWSTATEENCRYPTED",
+          "name": "__VIEWSTATEENCRYPTED",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "id": "txtUsername",
+          "name": "txtUsername",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "image",
+          "id": "ibtLogIn",
+          "name": "ibtLogIn",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnWebUrl",
+          "name": "hdnWebUrl",
+          "placeholder": null,
+          "value": "https://partners.hathway-connect.com:443/RandStrGenerator.asmx/GenerateRandStr"
+        },
+        {
+          "tag": "input",
+          "type": "image",
+          "id": "lnkforgot",
+          "name": "lnkforgot",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "password",
+          "id": "txtPassword",
+          "name": "txtPassword",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "image",
+          "id": "imgcatcharefresh",
+          "name": "imgcatcharefresh",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "id": "txtcaptcha",
+          "name": "txtcaptcha",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "id": "txtname",
+          "name": "txtname",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "textarea",
+          "type": null,
+          "id": "g-recaptcha-response",
+          "name": "g-recaptcha-response",
+          "placeholder": null,
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "submit",
+          "id": "btnreset",
+          "name": "btnreset",
+          "placeholder": null,
+          "value": "Reset"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnpop",
+          "name": "hdnpop",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "id": "txtOtp",
+          "name": "txtOtp",
+          "placeholder": "Enter OTP Number",
+          "value": null
+        },
+        {
+          "tag": "input",
+          "type": "submit",
+          "id": "btnOtpOk",
+          "name": "btnOtpOk",
+          "placeholder": null,
+          "value": "OK"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnPop2",
+          "name": "hdnPop2",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "submit",
+          "id": "btnGSTSet",
+          "name": "btnGSTSet",
+          "placeholder": null,
+          "value": "I AGREE"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnPolicy",
+          "name": "hdnPolicy",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnMsgBox",
+          "name": "hdnMsgBox",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "button",
+          "id": "Button3",
+          "name": "Button3",
+          "placeholder": null,
+          "value": "Cancel"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnCaptcha",
+          "name": "hdnCaptcha",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "button",
+          "id": null,
+          "name": null,
+          "placeholder": null,
+          "value": "Close"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnSession",
+          "name": "hdnSession",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnUsername",
+          "name": "hdnUsername",
+          "placeholder": null,
+          "value": ""
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "hdnPassword",
+          "name": "hdnPassword",
+          "placeholder": null,
+          "value": ""
+        }
+      ],
+      "buttons": [
+        {
+          "tag": "input",
+          "type": "submit",
+          "id": "btnreset",
+          "name": "btnreset",
+          "text": "Reset"
+        },
+        {
+          "tag": "input",
+          "type": "submit",
+          "id": "btnOtpOk",
+          "name": "btnOtpOk",
+          "text": "OK"
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "id": "lnkResendOtp1",
+          "name": null,
+          "text": "Resend"
+        },
+        {
+          "tag": "input",
+          "type": "submit",
+          "id": "btnGSTSet",
+          "name": "btnGSTSet",
+          "text": "I AGREE"
+        },
+        {
+          "tag": "input",
+          "type": "button",
+          "id": "Button3",
+          "name": "Button3",
+          "text": "Cancel"
+        },
+        {
+          "tag": "input",
+          "type": "button",
+          "id": null,
+          "name": null,
+          "text": "Close"
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "id": "btnSession",
+          "name": null,
+          "text": "YES"
+        },
+        {
+          "tag": "button",
+          "type": "button",
+          "id": "btnNo",
+          "name": null,
+          "text": "NO"
+        }
+      ],
+      "forms": [
+        {
+          "id": "form1",
+          "action": "./Login.aspx",
+          "method": "post",
+          "input_count": 28
+        }
+      ]
+    },
+    {
+      "url": "https://partners.hathway-connect.com/ErrorPage.aspx?aspxerrorpath=/Master/Master/frmgstn.aspx",
+      "title": "",
+      "links": [],
+      "inputs": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__VIEWSTATE",
+          "name": "__VIEWSTATE",
+          "placeholder": null,
+          "value": "PmLtHRs6ISYayrZB3fzGcZdGtsoZBlQlE9Bgpq53FZz7T0FVLyxXvx6kMxxKpPFXBd/05hUUgcfELscpIPtHz/iyzLXxDRgz1TQGUS/z9o4="
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__VIEWSTATEGENERATOR",
+          "name": "__VIEWSTATEGENERATOR",
+          "placeholder": null,
+          "value": "5ED29197"
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "id": "__VIEWSTATEENCRYPTED",
+          "name": "__VIEWSTATEENCRYPTED",
+          "placeholder": null,
+          "value": ""
+        }
+      ],
+      "buttons": [],
+      "forms": [
+        {
+          "id": "form1",
+          "action": "./ErrorPage.aspx?aspxerrorpath=%2fMaster%2fMaster%2ffrmgstn.aspx",
+          "method": "post",
+          "input_count": 3
+        }
+      ]
+    }
+  ]
+}
