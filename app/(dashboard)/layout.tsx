@@ -8,29 +8,32 @@ import { NavItems } from "@/components/NavItems";
 
 const NAV: Record<string, Array<{ href: string; label: string }>> = {
   boss: [
-    { href: "/boss", label: "Overview" },
-    { href: "/boss/customers", label: "Customers" },
-    { href: "/boss/packs", label: "Packs" },
-    { href: "/boss/tickets", label: "Tickets" },
-    { href: "/boss/transactions", label: "Transactions" },
-    { href: "/boss/employees", label: "Employees" },
-    { href: "/boss/reports", label: "Reports" },
-    { href: "/boss/settings", label: "Settings" }
+    { href: "/boss",               label: "Overview"      },
+    { href: "/boss/customers",     label: "Customers"     },
+    { href: "/boss/tickets",       label: "Tickets"       },
+    { href: "/boss/transactions",  label: "Transactions"  },
+    { href: "/boss/packs",         label: "Packs"         },
+    { href: "/boss/pack-management", label: "Pack Mgmt"  },
+    { href: "/boss/employees",     label: "Employees"     },
+    { href: "/boss/reports",       label: "Reports"       },
+    { href: "/boss/settings",      label: "Settings"      }
   ],
   callcenter: [
-    { href: "/callcenter", label: "Home" },
-    { href: "/callcenter/customers", label: "Customers" },
-    { href: "/callcenter/tickets", label: "My Tickets" }
+    { href: "/callcenter",           label: "Home"       },
+    { href: "/callcenter/customers", label: "Customers"  },
+    { href: "/callcenter/tickets",   label: "Tickets"    },
+    { href: "/callcenter/payments",  label: "Payments"   },
+    { href: "/callcenter/complaints",label: "Complaints" }
   ],
   pack_manager: [
-    { href: "/packmanager", label: "Home" },
-    { href: "/packmanager/tickets", label: "Special tickets" }
+    { href: "/packmanager",         label: "Home"            },
+    { href: "/packmanager/tickets", label: "Special Tickets" }
   ],
   field: [
-    { href: "/onfield", label: "Home" },
-    { href: "/onfield/customers", label: "Customers" },
-    { href: "/onfield/tasks", label: "All tasks" },
-    { href: "/onfield/tickets", label: "My Tickets" }
+    { href: "/onfield",           label: "Home"       },
+    { href: "/onfield/tasks",     label: "All Tasks"  },
+    { href: "/onfield/customers", label: "Customers"  },
+    { href: "/onfield/tickets",   label: "My Tickets" }
   ]
 };
 
