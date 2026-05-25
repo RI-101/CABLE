@@ -38,8 +38,13 @@ export default async function OnFieldHomePage() {
     .order("created_at", { ascending: false })
     .limit(50);
 
-  const open = (tasks ?? []).filter((t) => t.status === "assigned").length;
-  const inProgress = (tasks ?? []).filter((t) => t.status === "in_progress").length;
+  const PRIORITY_ORDER: Record<string, number> = { urgent: 0, high: 1, normal: 2, low: 3 };
+  const sortedTasks = (tasks ?? []).slice().sort((a, b) =>
+    (PRIORITY_ORDER[a.priority ?? "normal"] ?? 2) - (PRIORITY_ORDER[b.priority ?? "normal"] ?? 2)
+  );
+
+  const open = sortedTasks.filter((t) => t.status === "assigned").length;
+  const inProgress = sortedTasks.filter((t) => t.status === "in_progress").length;
 
   return (
     <div className="p-4 sm:p-6 space-y-5 max-w-2xl mx-auto">
@@ -59,7 +64,7 @@ export default async function OnFieldHomePage() {
       <div className="grid grid-cols-3 gap-3">
         <Kpi label="New" value={open} tone={open > 0 ? "warning" : "default"} />
         <Kpi label="In progress" value={inProgress} />
-        <Kpi label="Total" value={(tasks?.length ?? 0)} />
+        <Kpi label="Total" value={sortedTasks.length} />
       </div>
 
       <Card>
@@ -67,13 +72,13 @@ export default async function OnFieldHomePage() {
           <h2 className="text-sm font-medium">Your active tickets</h2>
         </CardHeader>
         <CardBody className="p-0">
-          {!tasks || tasks.length === 0 ? (
+          {sortedTasks.length === 0 ? (
             <div className="px-5 py-10 text-center text-text-muted text-sm">
               All clear — no tickets assigned to you right now.
             </div>
           ) : (
             <ul className="divide-y divide-border">
-              {tasks.map((t) => {
+              {sortedTasks.map((t) => {
                 const cust = (t as { customers?: { full_name?: string; phone?: string; address?: string; stb_number?: string } }).customers;
                 const minsAgo = Math.round(
                   (Date.now() - new Date(t.created_at).getTime()) / 60000

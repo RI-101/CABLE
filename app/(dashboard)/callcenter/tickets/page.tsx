@@ -45,7 +45,7 @@ export default async function CallCenterTicketsPage() {
         </div>
         <h1 className="text-3xl font-bold tracking-tight mt-1">My Tickets</h1>
         <p className="text-sm text-text-muted mt-1">
-          Raise new tickets for activation, complaints, or pack changes and track their status.
+          Raise activation or complaint tickets and track what you've filed.
         </p>
       </header>
 

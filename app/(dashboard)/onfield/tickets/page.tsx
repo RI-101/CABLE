@@ -25,7 +25,7 @@ export default async function OnFieldTicketsPage() {
        customers(full_name, phone, stb_number),
        networks(name)`
     )
-    .eq("raised_by", user.id)
+    .eq("assigned_to", user.id)
     .order("created_at", { ascending: false })
     .limit(200);
 
@@ -45,7 +45,7 @@ export default async function OnFieldTicketsPage() {
         </div>
         <h1 className="text-3xl font-bold tracking-tight mt-1">My Tickets</h1>
         <p className="text-sm text-text-muted mt-1">
-          Raise new tickets for activation, complaints, or pack changes and track their status.
+          All tickets assigned to you — complaints, activations, disconnections.
         </p>
       </header>
 

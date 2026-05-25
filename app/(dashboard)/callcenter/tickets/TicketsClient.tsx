@@ -458,9 +458,6 @@ function ComplaintForm({ submitting, onSubmit, onCancel }: {
       <FieldGroup label="Description">
         <Textarea name="description" rows={3} required placeholder="Describe the issue in detail…" />
       </FieldGroup>
-      <FieldGroup label="Screenshot URL (optional)">
-        <Input name="screenshot_url" type="url" placeholder="https://…" />
-      </FieldGroup>
       <FormActions submitting={submitting} label="Submit complaint" onCancel={onCancel} />
     </form>
   );
