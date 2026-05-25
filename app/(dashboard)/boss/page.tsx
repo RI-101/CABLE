@@ -49,7 +49,7 @@ export default async function BossOverviewPage() {
     supabase.from("complaints").select("*", { count: "exact", head: true }).in("status", ["open", "assigned", "in_progress", "escalated"]),
     supabase.from("automation_jobs").select("*", { count: "exact", head: true }).in("status", ["pending", "processing", "retrying"]),
     supabase.from("automation_jobs").select("*", { count: "exact", head: true }).eq("status", "failed").gte("created_at", todayIso),
-    supabase.from("customers").select("*", { count: "exact", head: true }).eq("status", "expired").lte("plan_expiry", fiveDaysAgo),
+    supabase.from("customers").select("*", { count: "exact", head: true }).not("status", "eq", "cancelled").lte("plan_expiry", fiveDaysAgo),
     supabase.from("payments").select("amount, payment_method, recorded_by").gte("created_at", todayIso),
     supabase.from("tickets").select("id, ticket_type, status, raised_by, resolved_at").gte("created_at", todayIso),
     supabase.from("tickets").select("id, customers(area)").eq("ticket_type", "complaint").gte("created_at", sixHoursAgo).in("status", ["open", "assigned", "in_progress"]),
